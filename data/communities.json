@@ -1,5 +1,24 @@
 [
  {
+  "name": "HackerX",
+  "cities": [
+   "bengaluru",
+   "chennai",
+   "delhi"
+  ],
+  "event_count": 6,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/bengaluru/hackerx-bengaluru-ai-employer-ticket-11-26/100001980342644158",
+   "https://allevents.in/bengaluru/hackerx-bengaluru-employer-ticket-11-26/100001980342644158",
+   "https://allevents.in/new-delhi/hackerx-delhi-ncr-ai-employer-ticket-12-10/100001982000892022",
+   "https://allevents.in/new-delhi/hackerx-delhi-ncr-employer-ticket-12-10/100001982000892022",
+   "https://allevents.in/chennai/hackerx-chennai-ai-employer-ticket-12-17/100001980428996440"
+  ]
+ },
+ {
   "name": "NobleProg",
   "cities": [
    "hyderabad",
@@ -15,25 +34,6 @@
    "https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248",
    "https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898",
    "https://allevents.in/hyderabad/osint-for-cybersecurity-and-threat-intelligence/100002003559731090"
-  ]
- },
- {
-  "name": "HackerX",
-  "cities": [
-   "bengaluru",
-   "chennai",
-   "delhi"
-  ],
-  "event_count": 5,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bengaluru/hackerx-bengaluru-ai-employer-ticket-11-26/100001980342644158",
-   "https://allevents.in/bengaluru/hackerx-bengaluru-employer-ticket-11-26/100001980342644158",
-   "https://allevents.in/new-delhi/hackerx-delhi-ncr-employer-ticket-12-10/100001982000892022",
-   "https://allevents.in/chennai/hackerx-chennai-ai-employer-ticket-12-17/100001980428996440",
-   "https://allevents.in/chennai/hackerx-chennai-employer-ticket-12-17/100001980428996440"
   ]
  },
  {
@@ -110,32 +110,6 @@
   ]
  },
  {
-  "name": "Nikhil Bhima",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bangalore/build-with-mistral-ai/80003181660302"
-  ]
- },
- {
-  "name": "evolve robot lab",
-  "cities": [
-   "chennai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/chennai/tamil-nadu-physical-ai-summit-2026/80002978744849"
-  ]
- },
- {
   "name": "Quality Thought",
   "cities": [
    "hyderabad"
@@ -175,6 +149,19 @@
   ]
  },
  {
+  "name": "Shalu Tyagi",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/innoscale-enterprise-ai-innovation-to-impact/4700031093272043"
+  ]
+ },
+ {
   "name": "RoboSpark PrP Pvt Ltd",
   "cities": [
    "noida"
@@ -211,6 +198,45 @@
   ],
   "upcoming": [
    "https://allevents.in/mumbai/sfe-india-facade-engineering-in-the-age-of-ai/100002004643312110"
+  ]
+ },
+ {
+  "name": "Elite social circle",
+  "cities": [
+   "delhi"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/new-delhi/strangers-meetup-tickets/80003630715545"
+  ]
+ },
+ {
+  "name": "Shubhangi Gupta",
+  "cities": [
+   "delhi"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/new-delhi/ncr-startup-afterhours-founders-and-builders-mixer/4700031093280609"
+  ]
+ },
+ {
+  "name": "NMG Labs",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/manus-20-meetup-gurugram/4700031093272950"
   ]
  },
  {
@@ -266,6 +292,32 @@
   ]
  },
  {
+  "name": "Bright Data",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/the-web-discovery-workshop-delhi/4700031093267804"
+  ]
+ },
+ {
+  "name": "Tauqeer Ahmad",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/observability-insights-impact-grafana-delhi-dec-2026-meetup/4700031086680459"
+  ]
+ },
+ {
   "name": "AICRA All India Council For Robotics & Automation",
   "cities": [
    "delhi"
@@ -289,6 +341,45 @@
   ],
   "upcoming": [
    "https://allevents.in/bangalore/explore-the-future-of-ev-technology-at-auto-ev-bharat-2026/200031066474308"
+  ]
+ },
+ {
+  "name": "Newton School of Technology",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/futurelab-off-script-leadership-dinner/4700031093273600"
+  ]
+ },
+ {
+  "name": "The Product Folks",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/make-it-count-stripe-x-the-product-folks/4700031093274209"
+  ]
+ },
+ {
+  "name": "Sonia",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
   ]
  },
  {
@@ -393,6 +484,19 @@
   ],
   "upcoming": [
    "https://allevents.in/indore/8th-bharat-agritech-agri-dairy-horti-and-food-processing-expo-tickets/80002865217951"
+  ]
+ },
+ {
+  "name": "stage-x",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/enterprise-ai-summit-gurugram-2027/4700031093268917"
   ]
  },
  {
