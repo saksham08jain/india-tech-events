@@ -110,32 +110,6 @@
   ]
  },
  {
-  "name": "Quality Thought",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/free-generative-ai-with-python-workshop-llm-rag-and-agentic-ai/100002004764021154"
-  ]
- },
- {
-  "name": "sunny",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/free-demo-session-data-analytics-with-ai-and-data-science-with-ai/100002005073778647"
-  ]
- },
- {
   "name": "Bluehost Events",
   "cities": [
    "bengaluru"
@@ -201,6 +175,19 @@
   ]
  },
  {
+  "name": "NMG Labs",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/manus-20-meetup-gurugram/4700031093272950"
+  ]
+ },
+ {
   "name": "Elite social circle",
   "cities": [
    "delhi"
@@ -224,19 +211,6 @@
   ],
   "upcoming": [
    "https://allevents.in/new-delhi/ncr-startup-afterhours-founders-and-builders-mixer/4700031093280609"
-  ]
- },
- {
-  "name": "NMG Labs",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/manus-20-meetup-gurugram/4700031093272950"
   ]
  },
  {
@@ -523,6 +497,19 @@
   ],
   "upcoming": [
    "https://allevents.in/noida/ai-student-conference-delhi-ncr/200031076330337"
+  ]
+ },
+ {
+  "name": "HackZ26",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/hackz26-national-level-inter-collegiate-hackathon-by-csea-prize-pool-\u20b9190000/80001486864116"
   ]
  },
  {
