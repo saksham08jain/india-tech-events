@@ -52,6 +52,20 @@
   ]
  },
  {
+  "name": "Quality Thought",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/cyber-security-training-demo-in-hyderabad-hands-on-security-learning-qu/100002005352943637",
+   "https://allevents.in/hyderabad/data-science-training-in-hyderabad-attend-free-demo-on-26th-november-2026/100002005245912504"
+  ]
+ },
+ {
   "name": "Institute of Product Leadership",
   "cities": [
    "bengaluru"
@@ -63,6 +77,20 @@
   "upcoming": [
    "https://allevents.in/bangalore/convergence-26-the-business-storytelling-festival-bengaluru/80003156231083",
    "https://allevents.in/bengaluru/convergence-26-the-business-storytelling-festival/100002004874495586"
+  ]
+ },
+ {
+  "name": "Sonia",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/claude-code-and-ai-coding-meetup-build-beyond-prompts/4700031093268513",
+   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
   ]
  },
  {
@@ -110,19 +138,6 @@
   ]
  },
  {
-  "name": "Bluehost Events",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bengaluru/small-business-ai-builder-tour-bangalore-india/100002003680086075"
-  ]
- },
- {
   "name": "Shalu Tyagi",
   "cities": [
    "gurugram"
@@ -162,6 +177,32 @@
   ]
  },
  {
+  "name": "PVblink Technology Pvt Ltd",
+  "cities": [
+   "kochi"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/kochi/pvblink-to-showcase-advanced-solar-inverters-at-kreepa-expo-2026-at-kochi-kerala/80004413335175"
+  ]
+ },
+ {
+  "name": "Startup Synerz",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/the-founders-walk-\u2022-idea-to-market-founders-connect-tickets/80003569661375"
+  ]
+ },
+ {
   "name": "SFE India Hub",
   "cities": [
    "mumbai"
@@ -175,6 +216,19 @@
   ]
  },
  {
+  "name": "Event Navigator",
+  "cities": [
+   "delhi"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/new-delhi/elev8-startup-summit-2026/3900030598969307"
+  ]
+ },
+ {
   "name": "NMG Labs",
   "cities": [
    "gurugram"
@@ -185,6 +239,19 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/manus-20-meetup-gurugram/4700031093272950"
+  ]
+ },
+ {
+  "name": "GraphQL Jaipur",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/graphql-developer-meetup/4700031097371544"
   ]
  },
  {
@@ -227,16 +294,16 @@
   ]
  },
  {
-  "name": "Event Navigator",
+  "name": "Techeve",
   "cities": [
-   "delhi"
+   "jaipur"
   ],
   "event_count": 1,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/new-delhi/elev8-startup-summit-2026/3900030598969307"
+   "https://allevents.in/jaipur/build-with-web-data/200031108602346"
   ]
  },
  {
@@ -318,6 +385,19 @@
   ]
  },
  {
+  "name": "Oyang India",
+  "cities": [
+   "mumbai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/oyang-india-at-nonwoven-tech-asia-and-hygienex-asia-2026-or-simply-nonwoven-tech-asia-and-hygienex-a/200031105365042"
+  ]
+ },
+ {
   "name": "Newton School of Technology",
   "cities": [
    "gurugram"
@@ -341,19 +421,6 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/make-it-count-stripe-x-the-product-folks/4700031093274209"
-  ]
- },
- {
-  "name": "Sonia",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
   ]
  },
  {
