@@ -52,20 +52,6 @@
   ]
  },
  {
-  "name": "Quality Thought",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/cyber-security-training-demo-in-hyderabad-hands-on-security-learning-qu/100002005352943637",
-   "https://allevents.in/hyderabad/data-science-training-in-hyderabad-attend-free-demo-on-26th-november-2026/100002005245912504"
-  ]
- },
- {
   "name": "Institute of Product Leadership",
   "cities": [
    "bengaluru"
@@ -138,32 +124,6 @@
   ]
  },
  {
-  "name": "Shalu Tyagi",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/innoscale-enterprise-ai-innovation-to-impact/4700031093272043"
-  ]
- },
- {
-  "name": "RoboSpark PrP Pvt Ltd",
-  "cities": [
-   "noida"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/noida/robospark-ai-robotics-and-drone-workshop/200031007579615"
-  ]
- },
- {
   "name": "NAVIGO Seminars",
   "cities": [
    "bengaluru"
@@ -174,6 +134,19 @@
   ],
   "upcoming": [
    "https://allevents.in/bangalore/next-generation-testing-and-ai-bangalore/80001436966343"
+  ]
+ },
+ {
+  "name": "Quality Thought",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/data-science-training-in-hyderabad-attend-free-demo-on-26th-november-2026/100002005245912504"
   ]
  },
  {
@@ -216,19 +189,6 @@
   ]
  },
  {
-  "name": "Event Navigator",
-  "cities": [
-   "delhi"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/new-delhi/elev8-startup-summit-2026/3900030598969307"
-  ]
- },
- {
   "name": "NMG Labs",
   "cities": [
    "gurugram"
@@ -252,6 +212,19 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/graphql-developer-meetup/4700031097371544"
+  ]
+ },
+ {
+  "name": "Event Navigator",
+  "cities": [
+   "delhi"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/new-delhi/elev8-startup-summit-2026/3900030598969307"
   ]
  },
  {
@@ -616,6 +589,19 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/8th-international-conference-on-machine-learning-and-soft-computing-mlsc-2027/80001536149924"
+  ]
+ },
+ {
+  "name": "AlGlorythm",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/fishpossible-the-tinyfish-hackathon/4700031099917804"
   ]
  },
  {
