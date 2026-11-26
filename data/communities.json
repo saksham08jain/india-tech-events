@@ -1,24 +1,5 @@
 [
  {
-  "name": "HackerX",
-  "cities": [
-   "bengaluru",
-   "chennai",
-   "delhi"
-  ],
-  "event_count": 6,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bengaluru/hackerx-bengaluru-ai-employer-ticket-11-26/100001980342644158",
-   "https://allevents.in/bengaluru/hackerx-bengaluru-employer-ticket-11-26/100001980342644158",
-   "https://allevents.in/new-delhi/hackerx-delhi-ncr-ai-employer-ticket-12-10/100001982000892022",
-   "https://allevents.in/new-delhi/hackerx-delhi-ncr-employer-ticket-12-10/100001982000892022",
-   "https://allevents.in/chennai/hackerx-chennai-ai-employer-ticket-12-17/100001980428996440"
-  ]
- },
- {
   "name": "NobleProg",
   "cities": [
    "hyderabad",
@@ -34,6 +15,23 @@
    "https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248",
    "https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898",
    "https://allevents.in/hyderabad/osint-for-cybersecurity-and-threat-intelligence/100002003559731090"
+  ]
+ },
+ {
+  "name": "HackerX",
+  "cities": [
+   "chennai",
+   "delhi"
+  ],
+  "event_count": 4,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/new-delhi/hackerx-delhi-ncr-ai-employer-ticket-12-10/100001982000892022",
+   "https://allevents.in/new-delhi/hackerx-delhi-ncr-employer-ticket-12-10/100001982000892022",
+   "https://allevents.in/chennai/hackerx-chennai-ai-employer-ticket-12-17/100001980428996440",
+   "https://allevents.in/chennai/hackerx-chennai-employer-ticket-12-17/100001980428996440"
   ]
  },
  {
@@ -124,45 +122,6 @@
   ]
  },
  {
-  "name": "NAVIGO Seminars",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bangalore/next-generation-testing-and-ai-bangalore/80001436966343"
-  ]
- },
- {
-  "name": "Quality Thought",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/data-science-training-in-hyderabad-attend-free-demo-on-26th-november-2026/100002005245912504"
-  ]
- },
- {
-  "name": "PVblink Technology Pvt Ltd",
-  "cities": [
-   "kochi"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/kochi/pvblink-to-showcase-advanced-solar-inverters-at-kreepa-expo-2026-at-kochi-kerala/80004413335175"
-  ]
- },
- {
   "name": "Startup Synerz",
   "cities": [
    "hyderabad"
@@ -173,6 +132,19 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/the-founders-walk-\u2022-idea-to-market-founders-connect-tickets/80003569661375"
+  ]
+ },
+ {
+  "name": "Quality Thought Training Institute In Hyderabad",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/cyber-security-training-in-hyderabad-free-demo-session-quality-thought-tickets/80003865209652"
   ]
  },
  {
