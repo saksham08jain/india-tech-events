@@ -35,18 +35,17 @@
   ]
  },
  {
-  "name": "CEDAT",
+  "name": "Sonia",
   "cities": [
-   "bengaluru"
+   "gurugram"
   ],
-  "event_count": 3,
+  "event_count": 2,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/bengaluru/startup-ecosystem-meetup-by-cedat/100002003345792193",
-   "https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179",
-   "https://allevents.in/bangalore/startup-stories-by-bengaluru-founders-tickets/80003203641237"
+   "https://allevents.in/gurugram/claude-code-and-ai-coding-meetup-build-beyond-prompts/4700031093268513",
+   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
   ]
  },
  {
@@ -64,20 +63,6 @@
   ]
  },
  {
-  "name": "Sonia",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/claude-code-and-ai-coding-meetup-build-beyond-prompts/4700031093268513",
-   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
-  ]
- },
- {
   "name": "Faria Education Group",
   "cities": [
    "noida"
@@ -89,6 +74,20 @@
   "upcoming": [
    "https://allevents.in/noida/teaching-and-learning-meetup-noida-2026/100002004112054103",
    "https://allevents.in/noida/teaching-and-learning-meetup-noida-2027/100002004112054103"
+  ]
+ },
+ {
+  "name": "CEDAT",
+  "cities": [
+   "bengaluru"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179",
+   "https://allevents.in/bangalore/startup-stories-by-bengaluru-founders-tickets/80003203641237"
   ]
  },
  {
@@ -119,45 +118,6 @@
   "upcoming": [
    "https://allevents.in/chennai/nus-master-of-technology-mtech-preview-entrance-test-and-interview-chennai/100002001429110346",
    "https://allevents.in/kochi/nus-master-of-technology-mtech-preview-entrance-test-and-interview-kochi/100002001529481559"
-  ]
- },
- {
-  "name": "Startup Synerz",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/the-founders-walk-\u2022-idea-to-market-founders-connect-tickets/80003569661375"
-  ]
- },
- {
-  "name": "Quality Thought Training Institute In Hyderabad",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/cyber-security-training-in-hyderabad-free-demo-session-quality-thought-tickets/80003865209652"
-  ]
- },
- {
-  "name": "SFE India Hub",
-  "cities": [
-   "mumbai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/mumbai/sfe-india-facade-engineering-in-the-age-of-ai/100002004643312110"
   ]
  },
  {
@@ -265,6 +225,19 @@
   ]
  },
  {
+  "name": "AB Sirs Coaching Centre",
+  "cities": [
+   "kolkata"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/kolkata/free-industrial-training-on-python-by-a-technologies/200031132893309"
+  ]
+ },
+ {
   "name": "Palium Skills Technical Training Institute",
   "cities": [
    "kolkata"
@@ -275,6 +248,19 @@
   ],
   "upcoming": [
    "https://allevents.in/kolkata/generative-ai-ai-agents-and-agentic-ai-course/200031083498945"
+  ]
+ },
+ {
+  "name": "A Technologies",
+  "cities": [
+   "kolkata"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/kolkata/free-industrial-training-on-python-by-a-technologies/200031132890204"
   ]
  },
  {
