@@ -1,23 +1,5 @@
 [
  {
-  "name": "NobleProg",
-  "cities": [
-   "hyderabad",
-   "mumbai"
-  ],
-  "event_count": 6,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/ai-finops-managing-llm-gpu-and-agentic-ai-costs/100002003559273722",
-   "https://allevents.in/hyderabad/physical-ai-for-industrial-robotics/100002003559384052",
-   "https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248",
-   "https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898",
-   "https://allevents.in/hyderabad/osint-for-cybersecurity-and-threat-intelligence/100002003559731090"
-  ]
- },
- {
   "name": "HackerX",
   "cities": [
    "chennai",
@@ -32,48 +14,6 @@
    "https://allevents.in/new-delhi/hackerx-delhi-ncr-employer-ticket-12-10/100001982000892022",
    "https://allevents.in/chennai/hackerx-chennai-ai-employer-ticket-12-17/100001980428996440",
    "https://allevents.in/chennai/hackerx-chennai-employer-ticket-12-17/100001980428996440"
-  ]
- },
- {
-  "name": "Sonia",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/claude-code-and-ai-coding-meetup-build-beyond-prompts/4700031093268513",
-   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
-  ]
- },
- {
-  "name": "Institute of Product Leadership",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bangalore/convergence-26-the-business-storytelling-festival-bengaluru/80003156231083",
-   "https://allevents.in/bengaluru/convergence-26-the-business-storytelling-festival/100002004874495586"
-  ]
- },
- {
-  "name": "Faria Education Group",
-  "cities": [
-   "noida"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/noida/teaching-and-learning-meetup-noida-2026/100002004112054103",
-   "https://allevents.in/noida/teaching-and-learning-meetup-noida-2027/100002004112054103"
   ]
  },
  {
@@ -121,81 +61,29 @@
   ]
  },
  {
-  "name": "NMG Labs",
+  "name": "Quality Thought",
   "cities": [
-   "gurugram"
+   "hyderabad"
   ],
   "event_count": 1,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/gurugram/manus-20-meetup-gurugram/4700031093272950"
+   "https://allevents.in/hyderabad/devops-training-free-demo-session-quality-thought-hyderabad/100002005500639399"
   ]
  },
  {
-  "name": "GraphQL Jaipur",
+  "name": "Quality Thought Training Institute In Hyderabad",
   "cities": [
-   "gurugram"
+   "hyderabad"
   ],
   "event_count": 1,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/gurugram/graphql-developer-meetup/4700031097371544"
-  ]
- },
- {
-  "name": "Event Navigator",
-  "cities": [
-   "delhi"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/new-delhi/elev8-startup-summit-2026/3900030598969307"
-  ]
- },
- {
-  "name": "Elite social circle",
-  "cities": [
-   "delhi"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/new-delhi/strangers-meetup-tickets/80003630715545"
-  ]
- },
- {
-  "name": "Shubhangi Gupta",
-  "cities": [
-   "delhi"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/new-delhi/ncr-startup-afterhours-founders-and-builders-mixer/4700031093280609"
-  ]
- },
- {
-  "name": "Tech. by MicroDegree",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bengaluru/tech\u0cb9\u0cb0\u0c9f\u0cc6-bengaluru-meetup-cloud-career-accelerator-2027/100002005020823256"
+   "https://allevents.in/hyderabad/multi-cloud-training-in-hyderabad-with-aws-azure-and-google-cloud-free-demo-at-quality-thought-ticke/80002998803687"
   ]
  },
  {
@@ -342,6 +230,19 @@
   ]
  },
  {
+  "name": "Sonia",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
+  ]
+ },
+ {
   "name": "The Product Folks",
   "cities": [
    "gurugram"
@@ -352,6 +253,19 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/make-it-count-stripe-x-the-product-folks/4700031093274209"
+  ]
+ },
+ {
+  "name": "NobleProg",
+  "cities": [
+   "mumbai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/osint-for-cybersecurity-and-threat-intelligence/100002003393269198"
   ]
  },
  {
@@ -495,6 +409,19 @@
   ],
   "upcoming": [
    "https://allevents.in/noida/ai-student-conference-delhi-ncr/200031076330337"
+  ]
+ },
+ {
+  "name": "Faria Education Group",
+  "cities": [
+   "noida"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/noida/teaching-and-learning-meetup-noida-2027/100002004112054103"
   ]
  },
  {
