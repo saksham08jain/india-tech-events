@@ -1,5 +1,23 @@
 [
  {
+  "name": "NobleProg",
+  "cities": [
+   "hyderabad",
+   "mumbai"
+  ],
+  "event_count": 5,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/osint-for-cybersecurity-and-threat-intelligence/100002003393269198",
+   "https://allevents.in/hyderabad/ai-finops-managing-llm-gpu-and-agentic-ai-costs/100002003559273722",
+   "https://allevents.in/hyderabad/physical-ai-for-industrial-robotics/100002003559384052",
+   "https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248",
+   "https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898"
+  ]
+ },
+ {
   "name": "HackerX",
   "cities": [
    "chennai",
@@ -73,45 +91,6 @@
   "upcoming": [
    "https://allevents.in/chennai/nus-master-of-technology-mtech-preview-entrance-test-and-interview-chennai/100002001429110346",
    "https://allevents.in/kochi/nus-master-of-technology-mtech-preview-entrance-test-and-interview-kochi/100002001529481559"
-  ]
- },
- {
-  "name": "Quality Thought",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/devops-training-free-demo-session-quality-thought-hyderabad/100002005500639399"
-  ]
- },
- {
-  "name": "Quality Thought Training Institute In Hyderabad",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/multi-cloud-training-in-hyderabad-with-aws-azure-and-google-cloud-free-demo-at-quality-thought-ticke/80002998803687"
-  ]
- },
- {
-  "name": "Techeve",
-  "cities": [
-   "jaipur"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/jaipur/build-with-web-data/200031108602346"
   ]
  },
  {
@@ -258,6 +237,19 @@
   ]
  },
  {
+  "name": "Startup Synerz",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/the-scale-arc-hyderabad-startup-and-founders-summit-tickets/80002121893594"
+  ]
+ },
+ {
   "name": "Akshu Founder Circle",
   "cities": [
    "gurugram"
@@ -307,19 +299,6 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/make-it-count-stripe-x-the-product-folks/4700031093274209"
-  ]
- },
- {
-  "name": "NobleProg",
-  "cities": [
-   "mumbai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/mumbai/osint-for-cybersecurity-and-threat-intelligence/100002003393269198"
   ]
  },
  {
@@ -492,19 +471,6 @@
   ]
  },
  {
-  "name": "Iapen Telangana Chapter",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001"
-  ]
- },
- {
   "name": "HackZ26",
   "cities": [
    "chennai"
@@ -515,6 +481,19 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/hackz26-national-level-inter-collegiate-hackathon-by-csea-prize-pool-\u20b9190000/80001486864116"
+  ]
+ },
+ {
+  "name": "Iapen Telangana Chapter",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001"
   ]
  },
  {
