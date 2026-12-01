@@ -94,45 +94,6 @@
   ]
  },
  {
-  "name": "Pantechelearning",
-  "cities": [
-   "chennai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/chennai/cac-sponsored-5-day-fdp-on-autonomous-vehicle-design-ai-perception-and-intelligent-navigation/200031088383940"
-  ]
- },
- {
-  "name": "AB Sirs Coaching Centre",
-  "cities": [
-   "kolkata"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/kolkata/free-industrial-training-on-python-by-a-technologies/200031132893309"
-  ]
- },
- {
-  "name": "Palium Skills Technical Training Institute",
-  "cities": [
-   "kolkata"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/kolkata/generative-ai-ai-agents-and-agentic-ai-course/200031083498945"
-  ]
- },
- {
   "name": "A Technologies",
   "cities": [
    "kolkata"
@@ -367,6 +328,19 @@
   ]
  },
  {
+  "name": "business viewpoint magazine",
+  "cities": [
+   "mumbai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/bharat-20-ai-summit-and-leadership-excellence-awards-2026-tickets/80007345756206"
+  ]
+ },
+ {
   "name": "Business Viewpoint Magazine",
   "cities": [
    "mumbai"
@@ -393,6 +367,19 @@
   ]
  },
  {
+  "name": "OpenSourceContributionSocial",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/open-source-contribution-social-gurugram/4700031150840040"
+  ]
+ },
+ {
   "name": "Quality Thought (The Global Skilling Company",
   "cities": [
    "hyderabad"
@@ -403,6 +390,19 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/ready-to-build-your-career-in-devops-and-multi-cloud-engineering/100002004879094341"
+  ]
+ },
+ {
+  "name": "AimNxt GenAI",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/gen-ai-and-agentic-ai-course-with-python/80002803717870"
   ]
  },
  {
@@ -471,6 +471,19 @@
   ]
  },
  {
+  "name": "Iapen Telangana Chapter",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001"
+  ]
+ },
+ {
   "name": "HackZ26",
   "cities": [
    "chennai"
@@ -484,16 +497,29 @@
   ]
  },
  {
-  "name": "Iapen Telangana Chapter",
+  "name": "Yugma Hackathon",
   "cities": [
-   "hyderabad"
+   "indore"
   ],
   "event_count": 1,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001"
+   "https://allevents.in/indore/yugma-10-36-hour-hackathon-indore-tickets/80001249622978"
+  ]
+ },
+ {
+  "name": "NAVIGO Seminars",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/ai-and-testing-conference-chennai-2027/80003294797053"
   ]
  },
  {
