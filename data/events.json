@@ -1,32 +1,6 @@
 [
  {
   "source": "allevents",
-  "title": "Turing in Bengaluru: India at the AI Frontier",
-  "url": "https://allevents.in/bengaluru/turing-in-bengaluru-india-at-the-ai-frontier/4700031086732622",
-  "start": "2026-12-02T00:00:00+00:00",
-  "end": "2026-12-02T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bengaluru",
-  "venue": "THE HUMMING TREE",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Free Industrial Training on Python (By A Technologies)",
-  "url": "https://allevents.in/kolkata/free-industrial-training-on-python-by-a-technologies/200031132890204",
-  "start": "2026-12-02T00:00:00+00:00",
-  "end": null,
-  "city": "kolkata",
-  "city_raw": "Kolkata",
-  "venue": "A Technologies",
-  "organizer": "A Technologies",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "QonfX: Invite-only Conference for QA & Tech Leaders | Hyderabad",
   "url": "https://allevents.in/hyderabad/qonfx-invite-only-conference-for-qa-and-tech-leaders-hyderabad/4700031097289806",
   "start": "2026-12-03T00:00:00+00:00",
@@ -126,6 +100,32 @@
   "city_raw": "Bengaluru",
   "venue": "Bengaluru",
   "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Keyframe 01: A Gen-AI Media Mixer in BLR",
+  "url": "https://allevents.in/bengaluru/keyframe-01-a-gen-ai-media-mixer-in-blr/4700031116034200",
+  "start": "2026-12-05T00:00:00+00:00",
+  "end": "2026-12-05T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bengaluru",
+  "venue": "All In Capital",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Startup Meetup Mumbai",
+  "url": "https://allevents.in/mumbai/startup-meetup-mumbai-tickets/80004494000337",
+  "start": "2026-12-05T00:00:00+00:00",
+  "end": "2026-12-05T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Venture Catalysts++ Group",
+  "organizer": "E-CELL IIT Madras",
   "description": "",
   "online": false
  },
@@ -287,19 +287,6 @@
  },
  {
   "source": "allevents",
-  "title": "Build Your 2nd Brain with AI",
-  "url": "https://allevents.in/mumbai/build-your-2nd-brain-with-ai/4700031181419954",
-  "start": "2026-12-08T00:00:00+00:00",
-  "end": "2026-12-08T00:00:00+00:00",
-  "city": "mumbai",
-  "city_raw": "Mumbai",
-  "venue": "Mumbai",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "Non Woven Tech Asia",
   "url": "https://allevents.in/mumbai/non-woven-tech-asia/3700031007455707",
   "start": "2026-12-08T00:00:00+00:00",
@@ -307,6 +294,19 @@
   "city": "mumbai",
   "city_raw": "Mumbai",
   "venue": "Bombay Exhibition Centre (BEC)",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Build Your 2nd Brain with AI",
+  "url": "https://allevents.in/mumbai/build-your-2nd-brain-with-ai/4700031181419954",
+  "start": "2026-12-08T00:00:00+00:00",
+  "end": "2026-12-08T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Mumbai",
   "organizer": "",
   "description": "",
   "online": false
@@ -334,6 +334,19 @@
   "city_raw": "Bangalore",
   "venue": "KTPO, Whitefield, Bengaluru",
   "organizer": "EV Green Ads & Leads",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Startup Talks by CEDAT",
+  "url": "https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179",
+  "start": "2026-12-09T00:00:00+00:00",
+  "end": "2026-12-09T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bangalore",
+  "venue": "Institute of Product Leadership | Executive MBA, Product Management Certification",
+  "organizer": "CEDAT",
   "description": "",
   "online": false
  },
@@ -399,19 +412,6 @@
   "city_raw": "Kolkata",
   "venue": "6, Netaji Subhas Road, Kolkata, India 700001, West Bengal",
   "organizer": "Calcutta Management Association",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Startup Talks by CEDAT",
-  "url": "https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179",
-  "start": "2026-12-09T00:00:00+00:00",
-  "end": "2026-12-09T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bangalore",
-  "venue": "Institute of Product Leadership | Executive MBA, Product Management Certification",
-  "organizer": "CEDAT",
   "description": "",
   "online": false
  },
@@ -505,6 +505,19 @@
   "organizer": "HackerX",
   "description": "",
   "online": false
+ },
+ {
+  "source": "devfolio",
+  "title": "CTF CICADA 2026",
+  "url": "https://devfolio.co/hackathons/ctf-cicada26",
+  "start": "2026-12-10T06:30:00+00:00",
+  "end": "2027-01-10T18:29:00+00:00",
+  "city": "unknown",
+  "city_raw": "",
+  "venue": "",
+  "organizer": "",
+  "description": "",
+  "online": true
  },
  {
   "source": "allevents",
@@ -625,6 +638,19 @@
  },
  {
   "source": "allevents",
+  "title": "Founders MeetUp",
+  "url": "https://allevents.in/gurugram/founders-meetup/4700031161239039",
+  "start": "2026-12-12T00:00:00+00:00",
+  "end": "2026-12-12T00:00:00+00:00",
+  "city": "gurugram",
+  "city_raw": "Gurugram",
+  "venue": "Akshu Career Pvt.Ltd",
+  "organizer": "Akshu Founder Circle",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "Founders Meetup",
   "url": "https://allevents.in/gurugram/founders-meetup/100002005518484775",
   "start": "2026-12-12T00:00:00+00:00",
@@ -690,6 +716,19 @@
  },
  {
   "source": "allevents",
+  "title": "Let's discuss Voice AI by 60db.ai",
+  "url": "https://allevents.in/mumbai/lets-discuss-voice-ai-by-60dbai/4700031093433619",
+  "start": "2026-12-13T00:00:00+00:00",
+  "end": "2026-12-13T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Mumbai",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "K!Hacks",
   "url": "https://allevents.in/chennai/khacks/200030990841848",
   "start": "2026-12-13T00:00:00+00:00",
@@ -710,19 +749,6 @@
   "city": "noida",
   "city_raw": "Noida",
   "venue": "Paytm",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Let's discuss Voice AI by 60db.ai",
-  "url": "https://allevents.in/mumbai/lets-discuss-voice-ai-by-60dbai/4700031093433619",
-  "start": "2026-12-13T00:00:00+00:00",
-  "end": "2026-12-13T00:00:00+00:00",
-  "city": "mumbai",
-  "city_raw": "Mumbai",
-  "venue": "Mumbai",
   "organizer": "",
   "description": "",
   "online": false
@@ -859,19 +885,6 @@
  },
  {
   "source": "allevents",
-  "title": "BHARAT 2.0 AI Summit & Leadership Excellence Awards 2026",
-  "url": "https://allevents.in/mumbai/bharat-20-ai-summit-and-leadership-excellence-awards-2026-tickets/80007345756206",
-  "start": "2026-12-20T00:00:00+00:00",
-  "end": "2026-12-20T00:00:00+00:00",
-  "city": "mumbai",
-  "city_raw": "Mumbai",
-  "venue": "JW Marriot Juhu Mumbai",
-  "organizer": "business viewpoint magazine",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "BHARAT 2.0 Conclave: AI Edition Bharat and the Age of Intelligence",
   "url": "https://allevents.in/mumbai/bharat-20-conclave-ai-edition-bharat-and-the-age-of-intelligence/200031059303609",
   "start": "2026-12-20T00:00:00+00:00",
@@ -898,6 +911,19 @@
  },
  {
   "source": "allevents",
+  "title": "BHARAT 2.0 AI Summit & Leadership Excellence Awards 2026",
+  "url": "https://allevents.in/mumbai/bharat-20-ai-summit-and-leadership-excellence-awards-2026-tickets/80007345756206",
+  "start": "2026-12-20T00:00:00+00:00",
+  "end": "2026-12-20T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "JW Marriot Juhu Mumbai",
+  "organizer": "business viewpoint magazine",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "Startup Stories by Bengaluru Founders",
   "url": "https://allevents.in/bangalore/startup-stories-by-bengaluru-founders-tickets/80003203641237",
   "start": "2026-12-21T00:00:00+00:00",
@@ -906,6 +932,19 @@
   "city_raw": "Bangalore",
   "venue": "Institute of Product Leadership | Executive MBA, Product Management Certification",
   "organizer": "CEDAT",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Drone Technology - 40 Hours Winter Bootcamp Program'26",
+  "url": "https://allevents.in/chennai/drone-technology-40-hours-winter-bootcamp-program26/4100031147201411",
+  "start": "2026-12-22T00:00:00+00:00",
+  "end": "2026-12-26T00:00:00+00:00",
+  "city": "chennai",
+  "city_raw": "Chennai",
+  "venue": "IIT Madras Research Park",
+  "organizer": "",
   "description": "",
   "online": false
  },
@@ -924,14 +963,14 @@
  },
  {
   "source": "allevents",
-  "title": "Drone Technology - 40 Hours Winter Bootcamp Program'26",
-  "url": "https://allevents.in/chennai/drone-technology-40-hours-winter-bootcamp-program26/4100031147201411",
+  "title": "Upgrade Your Existing CCTV With AI: Live Security & Workforce Monitoring Demo",
+  "url": "https://allevents.in/kolkata/upgrade-your-existing-cctv-with-ai-live-security-and-workforce-monitoring-demo/200031186239114",
   "start": "2026-12-22T00:00:00+00:00",
-  "end": "2026-12-26T00:00:00+00:00",
-  "city": "chennai",
-  "city_raw": "Chennai",
-  "venue": "IIT Madras Research Park",
-  "organizer": "",
+  "end": null,
+  "city": "kolkata",
+  "city_raw": "Kolkata",
+  "venue": "18th Floor, Module 1, Imagine Tech Park, DP Block, Sector V, Bidhannagar, Kolkata, India 700091, West Bengal",
+  "organizer": "Techno Exponent",
   "description": "",
   "online": false
  },
@@ -1314,19 +1353,6 @@
  },
  {
   "source": "allevents",
-  "title": "PRE-CONFERENCE WORKSHOP ON AI",
-  "url": "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001",
-  "start": "2027-01-29T00:00:00+00:00",
-  "end": null,
-  "city": "hyderabad",
-  "city_raw": "Hyderabad",
-  "venue": "Continental Hospital",
-  "organizer": "Iapen Telangana Chapter",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "HackZ'26 | National Level Inter-Collegiate Hackathon by CSEA | Prize pool \u20b91,90,000",
   "url": "https://allevents.in/chennai/hackz26-national-level-inter-collegiate-hackathon-by-csea-prize-pool-\u20b9190000/80001486864116",
   "start": "2027-01-29T00:00:00+00:00",
@@ -1335,6 +1361,19 @@
   "city_raw": "Chennai",
   "venue": "CEG, Sardar Patel Road, Anna University, Guindy, Chennai, Tamil Nadu, India",
   "organizer": "HackZ26",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "PRE-CONFERENCE WORKSHOP ON AI",
+  "url": "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001",
+  "start": "2027-01-29T00:00:00+00:00",
+  "end": null,
+  "city": "hyderabad",
+  "city_raw": "Hyderabad",
+  "venue": "Continental Hospital",
+  "organizer": "Iapen Telangana Chapter",
   "description": "",
   "online": false
  },
@@ -1444,6 +1483,19 @@
  },
  {
   "source": "devfolio",
+  "title": "Minefesto 2K27",
+  "url": "https://devfolio.co/hackathons/minefesto2k27",
+  "start": "2027-02-13T02:30:00+00:00",
+  "end": "2027-02-14T00:30:00+00:00",
+  "city": "unknown",
+  "city_raw": "",
+  "venue": "",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "devfolio",
   "title": "Texus 2027",
   "url": "https://devfolio.co/hackathons/texus27",
   "start": "2027-02-13T04:00:00+00:00",
@@ -1543,6 +1595,19 @@
   "city_raw": "",
   "venue": "",
   "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "2nd International Conference on Recent Advances in NanoScience and Technology, RAINSAT-2027",
+  "url": "https://allevents.in/chennai/2nd-international-conference-on-recent-advances-in-nanoscience-and-technology-rainsat-2027/200031183758330",
+  "start": "2027-03-01T00:00:00+00:00",
+  "end": "2027-03-05T00:00:00+00:00",
+  "city": "chennai",
+  "city_raw": "Chennai",
+  "venue": "Sathyabama University",
+  "organizer": "Brijitta Joseph",
   "description": "",
   "online": false
  },

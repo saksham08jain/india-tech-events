@@ -49,6 +49,20 @@
   ]
  },
  {
+  "name": "Akshu Founder Circle",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/founders-meetup/4700031161239039",
+   "https://allevents.in/gurugram/founders-meetup/100002005518484775"
+  ]
+ },
+ {
   "name": "BlaBla Language Exchange - India",
   "cities": [
    "delhi",
@@ -94,19 +108,6 @@
   ]
  },
  {
-  "name": "A Technologies",
-  "cities": [
-   "kolkata"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/kolkata/free-industrial-training-on-python-by-a-technologies/200031132890204"
-  ]
- },
- {
   "name": "Bright Data",
   "cities": [
    "gurugram"
@@ -117,6 +118,19 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/the-web-discovery-workshop-delhi/4700031093267804"
+  ]
+ },
+ {
+  "name": "E-CELL IIT Madras",
+  "cities": [
+   "mumbai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/startup-meetup-mumbai-tickets/80004494000337"
   ]
  },
  {
@@ -208,19 +222,6 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/the-scale-arc-hyderabad-startup-and-founders-summit-tickets/80002121893594"
-  ]
- },
- {
-  "name": "Akshu Founder Circle",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/founders-meetup/100002005518484775"
   ]
  },
  {
@@ -328,19 +329,6 @@
   ]
  },
  {
-  "name": "business viewpoint magazine",
-  "cities": [
-   "mumbai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/mumbai/bharat-20-ai-summit-and-leadership-excellence-awards-2026-tickets/80007345756206"
-  ]
- },
- {
   "name": "Business Viewpoint Magazine",
   "cities": [
    "mumbai"
@@ -364,6 +352,32 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/ai-agents-build-circle-gurugram/4700031150837430"
+  ]
+ },
+ {
+  "name": "business viewpoint magazine",
+  "cities": [
+   "mumbai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/bharat-20-ai-summit-and-leadership-excellence-awards-2026-tickets/80007345756206"
+  ]
+ },
+ {
+  "name": "Techno Exponent",
+  "cities": [
+   "kolkata"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/kolkata/upgrade-your-existing-cctv-with-ai-live-security-and-workforce-monitoring-demo/200031186239114"
   ]
  },
  {
@@ -471,19 +485,6 @@
   ]
  },
  {
-  "name": "Iapen Telangana Chapter",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001"
-  ]
- },
- {
   "name": "HackZ26",
   "cities": [
    "chennai"
@@ -494,6 +495,19 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/hackz26-national-level-inter-collegiate-hackathon-by-csea-prize-pool-\u20b9190000/80001486864116"
+  ]
+ },
+ {
+  "name": "Iapen Telangana Chapter",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001"
   ]
  },
  {
@@ -572,6 +586,19 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/fishpossible-the-tinyfish-hackathon/4700031099917804"
+  ]
+ },
+ {
+  "name": "Brijitta Joseph",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/2nd-international-conference-on-recent-advances-in-nanoscience-and-technology-rainsat-2027/200031183758330"
   ]
  },
  {
