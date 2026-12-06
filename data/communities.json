@@ -344,6 +344,19 @@
   ]
  },
  {
+  "name": "EtriqAI Developers",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/building-real-time-data-pipelines-with-apache-flink/4700031205643628"
+  ]
+ },
+ {
   "name": "Business Viewpoint Magazine",
   "cities": [
    "mumbai"
@@ -500,19 +513,6 @@
   ]
  },
  {
-  "name": "Iapen Telangana Chapter",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001"
-  ]
- },
- {
   "name": "Kurukshetra CEG",
   "cities": [
    "chennai"
@@ -523,6 +523,19 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/design-hacks27/200031199660403"
+  ]
+ },
+ {
+  "name": "Iapen Telangana Chapter",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001"
   ]
  },
  {
@@ -617,19 +630,6 @@
   ]
  },
  {
-  "name": "13th International Conference on Software Engineering (SOFE 2027)",
-  "cities": [
-   "chennai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/chennai/13th-international-conference-on-software-engineering-sofe-2027/80002964650486"
-  ]
- },
- {
   "name": "Johannes J H Paulides",
   "cities": [
    "chennai"
@@ -640,6 +640,19 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/8th-international-conference-on-cloud-computing-and-iot-ccciot-2027-tickets/80006203990584"
+  ]
+ },
+ {
+  "name": "13th International Conference on Software Engineering (SOFE 2027)",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/13th-international-conference-on-software-engineering-sofe-2027/80002964650486"
   ]
  },
  {

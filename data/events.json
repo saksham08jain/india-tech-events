@@ -1,44 +1,5 @@
 [
  {
-  "source": "devfolio",
-  "title": "ABHYUDAYA 2026",
-  "url": "https://devfolio.co/hackathons/abhyudaya",
-  "start": "2026-12-05T03:30:00+00:00",
-  "end": "2026-12-07T04:30:00+00:00",
-  "city": "unknown",
-  "city_raw": "",
-  "venue": "",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "AI Founders & Leaders Brunch",
-  "url": "https://allevents.in/bengaluru/ai-founders-and-leaders-brunch/4700031093962836",
-  "start": "2026-12-06T00:00:00+00:00",
-  "end": "2026-12-06T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bengaluru",
-  "venue": "Bengaluru",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Cybersecurity Unfiltered | Hack, Defend & Connect",
-  "url": "https://allevents.in/noida/cybersecurity-unfiltered-hack-defend-and-connect/4700031093268208",
-  "start": "2026-12-06T00:00:00+00:00",
-  "end": "2026-12-06T00:00:00+00:00",
-  "city": "noida",
-  "city_raw": "Noida",
-  "venue": "Noida",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
   "source": "allevents",
   "title": "Global Artificial Intelligence Summit & Awards",
   "url": "https://allevents.in/new-delhi/global-artificial-intelligence-summit-and-awards/3700031056318535",
@@ -100,19 +61,6 @@
   "city_raw": "Bangalore",
   "venue": "KTPO, Whitefield, Bengaluru",
   "organizer": "EV Green Ads & Leads",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Startup Talks by CEDAT",
-  "url": "https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179",
-  "start": "2026-12-09T00:00:00+00:00",
-  "end": "2026-12-09T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bangalore",
-  "venue": "Institute of Product Leadership | Executive MBA, Product Management Certification",
-  "organizer": "CEDAT",
   "description": "",
   "online": false
  },
@@ -182,6 +130,19 @@
   "online": false
  },
  {
+  "source": "allevents",
+  "title": "Startup Talks by CEDAT",
+  "url": "https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179",
+  "start": "2026-12-09T00:00:00+00:00",
+  "end": "2026-12-09T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bangalore",
+  "venue": "Institute of Product Leadership | Executive MBA, Product Management Certification",
+  "organizer": "CEDAT",
+  "description": "",
+  "online": false
+ },
+ {
   "source": "devfolio",
   "title": "MakerSpark",
   "url": "https://devfolio.co/hackathons/makerspark",
@@ -209,19 +170,6 @@
  },
  {
   "source": "allevents",
-  "title": "Voice AI Day Bengaluru",
-  "url": "https://allevents.in/bengaluru/voice-ai-day-bengaluru/4700031093964653",
-  "start": "2026-12-10T00:00:00+00:00",
-  "end": "2026-12-10T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bengaluru",
-  "venue": "Bengaluru",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "Hiring for the AI-first Startup - a Talent Mosaic HR Mixer",
   "url": "https://allevents.in/bengaluru/hiring-for-the-ai-first-startup-a-talent-mosaic-hr-mixer/4700031123448000",
   "start": "2026-12-10T00:00:00+00:00",
@@ -242,6 +190,19 @@
   "city": "mumbai",
   "city_raw": "Mumbai",
   "venue": "Mumbai",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Voice AI Day Bengaluru",
+  "url": "https://allevents.in/bengaluru/voice-ai-day-bengaluru/4700031093964653",
+  "start": "2026-12-10T00:00:00+00:00",
+  "end": "2026-12-10T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bengaluru",
+  "venue": "Bengaluru",
   "organizer": "",
   "description": "",
   "online": false
@@ -417,6 +378,19 @@
  },
  {
   "source": "allevents",
+  "title": "Founders MeetUp",
+  "url": "https://allevents.in/gurugram/founders-meetup/4700031161239039",
+  "start": "2026-12-12T00:00:00+00:00",
+  "end": "2026-12-12T00:00:00+00:00",
+  "city": "gurugram",
+  "city_raw": "Gurugram",
+  "venue": "Akshu Career Pvt.Ltd",
+  "organizer": "Akshu Founder Circle",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "AI Tools Show & Tell | Claude, Gemini, Codex & OpenClaw",
   "url": "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906",
   "start": "2026-12-12T00:00:00+00:00",
@@ -438,19 +412,6 @@
   "city_raw": "Gurugram",
   "venue": "ThoughtWorks Technologies",
   "organizer": "Invicta Nexus",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Founders MeetUp",
-  "url": "https://allevents.in/gurugram/founders-meetup/4700031161239039",
-  "start": "2026-12-12T00:00:00+00:00",
-  "end": "2026-12-12T00:00:00+00:00",
-  "city": "gurugram",
-  "city_raw": "Gurugram",
-  "venue": "Akshu Career Pvt.Ltd",
-  "organizer": "Akshu Founder Circle",
   "description": "",
   "online": false
  },
@@ -508,6 +469,19 @@
  },
  {
   "source": "allevents",
+  "title": "Let's discuss Voice AI by 60db.ai",
+  "url": "https://allevents.in/mumbai/lets-discuss-voice-ai-by-60dbai/4700031093433619",
+  "start": "2026-12-13T00:00:00+00:00",
+  "end": "2026-12-13T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Mumbai",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "K!Hacks",
   "url": "https://allevents.in/chennai/khacks/200030990841848",
   "start": "2026-12-13T00:00:00+00:00",
@@ -541,19 +515,6 @@
   "city": "noida",
   "city_raw": "Noida",
   "venue": "Paytm",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Let's discuss Voice AI by 60db.ai",
-  "url": "https://allevents.in/mumbai/lets-discuss-voice-ai-by-60dbai/4700031093433619",
-  "start": "2026-12-13T00:00:00+00:00",
-  "end": "2026-12-13T00:00:00+00:00",
-  "city": "mumbai",
-  "city_raw": "Mumbai",
-  "venue": "Mumbai",
   "organizer": "",
   "description": "",
   "online": false
@@ -664,6 +625,32 @@
  },
  {
   "source": "allevents",
+  "title": "AI Product Management Meetup",
+  "url": "https://allevents.in/mumbai/ai-product-management-meetup/4700031123357307",
+  "start": "2026-12-19T00:00:00+00:00",
+  "end": "2026-12-19T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Mumbai",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "NRI Homecoming Meetup - Mumbai",
+  "url": "https://allevents.in/mumbai/nri-homecoming-meetup-mumbai/4700031150855939",
+  "start": "2026-12-19T00:00:00+00:00",
+  "end": "2026-12-19T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Mumbai",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "Cyberslay Meetup - Hyderabad",
   "url": "https://allevents.in/hyderabad/cyberslay-meetup-hyderabad/100002005071256102",
   "start": "2026-12-19T00:00:00+00:00",
@@ -672,6 +659,19 @@
   "city_raw": "Hyderabad",
   "venue": "15th floor, Manjeera Trinity Corporate, Segment Spaces, 1502, JNTU Rd, Kukatpally Housing Board Colony, K P H B Phase 3, Kukatpally, Hyderabad, Telangana 500072",
   "organizer": "Akanksha Reddy",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Building Real-Time Data Pipelines with Apache Flink",
+  "url": "https://allevents.in/gurugram/building-real-time-data-pipelines-with-apache-flink/4700031205643628",
+  "start": "2026-12-19T00:00:00+00:00",
+  "end": "2026-12-19T00:00:00+00:00",
+  "city": "gurugram",
+  "city_raw": "Gurugram",
+  "venue": "ThoughtWorks Technologies",
+  "organizer": "EtriqAI Developers",
   "description": "",
   "online": false
  },
@@ -1210,19 +1210,6 @@
  },
  {
   "source": "allevents",
-  "title": "PRE-CONFERENCE WORKSHOP ON AI",
-  "url": "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001",
-  "start": "2027-01-29T00:00:00+00:00",
-  "end": null,
-  "city": "hyderabad",
-  "city_raw": "Hyderabad",
-  "venue": "Continental Hospital",
-  "organizer": "Iapen Telangana Chapter",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "Design Hacks'27",
   "url": "https://allevents.in/chennai/design-hacks27/200031199660403",
   "start": "2027-01-29T00:00:00+00:00",
@@ -1231,6 +1218,19 @@
   "city_raw": "Chennai",
   "venue": "College of Engineering, Guindy, Chennai, India 600025, Tamil Nadu",
   "organizer": "Kurukshetra CEG",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "PRE-CONFERENCE WORKSHOP ON AI",
+  "url": "https://allevents.in/hyderabad/pre-conference-workshop-on-ai/200031159592001",
+  "start": "2027-01-29T00:00:00+00:00",
+  "end": null,
+  "city": "hyderabad",
+  "city_raw": "Hyderabad",
+  "venue": "Continental Hospital",
+  "organizer": "Iapen Telangana Chapter",
   "description": "",
   "online": false
  },
@@ -1574,19 +1574,6 @@
  },
  {
   "source": "allevents",
-  "title": "13th International Conference on Software Engineering (SOFE 2027)",
-  "url": "https://allevents.in/chennai/13th-international-conference-on-software-engineering-sofe-2027/80002964650486",
-  "start": "2027-07-30T00:00:00+00:00",
-  "end": "2027-07-31T00:00:00+00:00",
-  "city": "chennai",
-  "city_raw": "Chennai",
-  "venue": "Chennai",
-  "organizer": "13th International Conference on Software Engineering (SOFE 2027)",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "8th International Conference on Cloud Computing and IoT (CCCIoT 2027)",
   "url": "https://allevents.in/chennai/8th-international-conference-on-cloud-computing-and-iot-ccciot-2027-tickets/80006203990584",
   "start": "2027-07-30T00:00:00+00:00",
@@ -1595,6 +1582,19 @@
   "city_raw": "Chennai",
   "venue": "Chennai, India",
   "organizer": "Johannes J H Paulides",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "13th International Conference on Software Engineering (SOFE 2027)",
+  "url": "https://allevents.in/chennai/13th-international-conference-on-software-engineering-sofe-2027/80002964650486",
+  "start": "2027-07-30T00:00:00+00:00",
+  "end": "2027-07-31T00:00:00+00:00",
+  "city": "chennai",
+  "city_raw": "Chennai",
+  "venue": "Chennai",
+  "organizer": "13th International Conference on Software Engineering (SOFE 2027)",
   "description": "",
   "online": false
  },
