@@ -1,19 +1,6 @@
 [
  {
   "source": "allevents",
-  "title": "Global Artificial Intelligence Summit & Awards",
-  "url": "https://allevents.in/new-delhi/global-artificial-intelligence-summit-and-awards/3700031056318535",
-  "start": "2026-12-07T00:00:00+00:00",
-  "end": "2026-12-08T00:00:00+00:00",
-  "city": "delhi",
-  "city_raw": "New Delhi",
-  "venue": "Bharat Mandapam",
-  "organizer": "AICRA All India Council For Robotics & Automation",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "AI GTM 101: run your whole go-to-market engine with AI",
   "url": "https://allevents.in/bengaluru/ai-gtm-101-run-your-whole-go-to-market-engine-with-ai/4700031123443539",
   "start": "2026-12-08T00:00:00+00:00",
@@ -35,6 +22,19 @@
   "city_raw": "Mumbai",
   "venue": "Bombay Exhibition Centre (BEC)",
   "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "From Practitioner to CISO: Building Your Path to Cybersecurity Leadership",
+  "url": "https://allevents.in/noida/from-practitioner-to-ciso-building-your-path-to-cybersecurity-leadership-tickets/80004311407568",
+  "start": "2026-12-08T00:00:00+00:00",
+  "end": "2026-12-08T00:00:00+00:00",
+  "city": "noida",
+  "city_raw": "Noida",
+  "venue": "Noida",
+  "organizer": "InfosecTrain",
   "description": "",
   "online": false
  },
@@ -66,6 +66,19 @@
  },
  {
   "source": "allevents",
+  "title": "Startup Talks by CEDAT",
+  "url": "https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179",
+  "start": "2026-12-09T00:00:00+00:00",
+  "end": "2026-12-09T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bangalore",
+  "venue": "Institute of Product Leadership | Executive MBA, Product Management Certification",
+  "organizer": "CEDAT",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "AI Builders Meet-up, Bangalore",
   "url": "https://allevents.in/bengaluru/ai-builders-meet-up-bangalore/4700031093962229",
   "start": "2026-12-09T00:00:00+00:00",
@@ -82,7 +95,7 @@
   "title": "Are Emojis & AI Killing Words?",
   "url": "https://allevents.in/mumbai/are-emojis-and-ai-killing-words/3900031116926340",
   "start": "2026-12-09T00:00:00+00:00",
-  "end": "2026-12-09T00:00:00+00:00",
+  "end": null,
   "city": "mumbai",
   "city_raw": "Mumbai",
   "venue": "The Library at NMACC",
@@ -130,19 +143,6 @@
   "online": false
  },
  {
-  "source": "allevents",
-  "title": "Startup Talks by CEDAT",
-  "url": "https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179",
-  "start": "2026-12-09T00:00:00+00:00",
-  "end": "2026-12-09T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bangalore",
-  "venue": "Institute of Product Leadership | Executive MBA, Product Management Certification",
-  "organizer": "CEDAT",
-  "description": "",
-  "online": false
- },
- {
   "source": "devfolio",
   "title": "MakerSpark",
   "url": "https://devfolio.co/hackathons/makerspark",
@@ -170,6 +170,19 @@
  },
  {
   "source": "allevents",
+  "title": "Voice AI Day Bengaluru",
+  "url": "https://allevents.in/bengaluru/voice-ai-day-bengaluru/4700031093964653",
+  "start": "2026-12-10T00:00:00+00:00",
+  "end": "2026-12-10T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bengaluru",
+  "venue": "Bengaluru",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "Hiring for the AI-first Startup - a Talent Mosaic HR Mixer",
   "url": "https://allevents.in/bengaluru/hiring-for-the-ai-first-startup-a-talent-mosaic-hr-mixer/4700031123448000",
   "start": "2026-12-10T00:00:00+00:00",
@@ -190,19 +203,6 @@
   "city": "mumbai",
   "city_raw": "Mumbai",
   "venue": "Mumbai",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Voice AI Day Bengaluru",
-  "url": "https://allevents.in/bengaluru/voice-ai-day-bengaluru/4700031093964653",
-  "start": "2026-12-10T00:00:00+00:00",
-  "end": "2026-12-10T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bengaluru",
-  "venue": "Bengaluru",
   "organizer": "",
   "description": "",
   "online": false
@@ -276,6 +276,19 @@
   "source": "allevents",
   "title": "Build your own office of AI coworkers | Hack Hour by Munder Difflin",
   "url": "https://allevents.in/bengaluru/build-your-own-office-of-ai-coworkers-hack-hour-by-munder-difflin/4700031093989724",
+  "start": "2026-12-12T00:00:00+00:00",
+  "end": "2026-12-12T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bengaluru",
+  "venue": "Bengaluru",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Logitech MX Roadshow 2: AI IDEs & Agentic Workflows | BLR Edition",
+  "url": "https://allevents.in/bengaluru/logitech-mx-roadshow-2-ai-ides-and-agentic-workflows-blr-edition/4700031226806033",
   "start": "2026-12-12T00:00:00+00:00",
   "end": "2026-12-12T00:00:00+00:00",
   "city": "bengaluru",
@@ -391,19 +404,6 @@
  },
  {
   "source": "allevents",
-  "title": "AI Tools Show & Tell | Claude, Gemini, Codex & OpenClaw",
-  "url": "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906",
-  "start": "2026-12-12T00:00:00+00:00",
-  "end": "2026-12-12T00:00:00+00:00",
-  "city": "gurugram",
-  "city_raw": "Gurugram",
-  "venue": "Gurugram",
-  "organizer": "Sonia",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "AI Makers Lab",
   "url": "https://allevents.in/gurugram/ai-makers-lab/4700031161237323",
   "start": "2026-12-12T00:00:00+00:00",
@@ -412,6 +412,32 @@
   "city_raw": "Gurugram",
   "venue": "ThoughtWorks Technologies",
   "organizer": "Invicta Nexus",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Business Systems and Processes: Team Building",
+  "url": "https://allevents.in/gurugram/business-systems-and-processes-team-building/4700031226708956",
+  "start": "2026-12-12T00:00:00+00:00",
+  "end": "2026-12-12T00:00:00+00:00",
+  "city": "gurugram",
+  "city_raw": "Gurugram",
+  "venue": "WeWork Forum",
+  "organizer": "COHORT 14 Indian Startup School",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "AI Tools Show & Tell | Claude, Gemini, Codex & OpenClaw",
+  "url": "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906",
+  "start": "2026-12-12T00:00:00+00:00",
+  "end": "2026-12-12T00:00:00+00:00",
+  "city": "gurugram",
+  "city_raw": "Gurugram",
+  "venue": "Gurugram",
+  "organizer": "Sonia",
   "description": "",
   "online": false
  },
@@ -664,6 +690,19 @@
  },
  {
   "source": "allevents",
+  "title": "Generative and Agentic AI",
+  "url": "https://allevents.in/chennai/generative-and-agentic-ai/4100031236408734",
+  "start": "2026-12-19T00:00:00+00:00",
+  "end": "2026-12-27T00:00:00+00:00",
+  "city": "chennai",
+  "city_raw": "Chennai",
+  "venue": "IIT Madras Research Park",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "Building Real-Time Data Pipelines with Apache Flink",
   "url": "https://allevents.in/gurugram/building-real-time-data-pipelines-with-apache-flink/4700031205643628",
   "start": "2026-12-19T00:00:00+00:00",
@@ -737,6 +776,19 @@
   "city_raw": "Mumbai",
   "venue": "JW Marriott Mumbai Juhu",
   "organizer": "Business Viewpoint Magazine",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Neuralarc KlaudePod 12 - Cybersecurity",
+  "url": "https://allevents.in/mumbai/neuralarc-klaudepod-12-cybersecurity/4700031226718049",
+  "start": "2026-12-20T00:00:00+00:00",
+  "end": "2026-12-20T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Grandmama\u2019s Cafe, Oshiwara",
+  "organizer": "",
   "description": "",
   "online": false
  },

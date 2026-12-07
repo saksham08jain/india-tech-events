@@ -136,16 +136,16 @@
   ]
  },
  {
-  "name": "AICRA All India Council For Robotics & Automation",
+  "name": "InfosecTrain",
   "cities": [
-   "delhi"
+   "noida"
   ],
   "event_count": 1,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/new-delhi/global-artificial-intelligence-summit-and-awards/3700031056318535"
+   "https://allevents.in/noida/from-practitioner-to-ciso-building-your-path-to-cybersecurity-leadership-tickets/80004311407568"
   ]
  },
  {
@@ -227,19 +227,6 @@
   ]
  },
  {
-  "name": "Sonia",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
-  ]
- },
- {
   "name": "Invicta Nexus",
   "cities": [
    "gurugram"
@@ -250,6 +237,32 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/ai-makers-lab/4700031161237323"
+  ]
+ },
+ {
+  "name": "COHORT 14 Indian Startup School",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/business-systems-and-processes-team-building/4700031226708956"
+  ]
+ },
+ {
+  "name": "Sonia",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
   ]
  },
  {
