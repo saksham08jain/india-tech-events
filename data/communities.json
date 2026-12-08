@@ -136,19 +136,6 @@
   ]
  },
  {
-  "name": "InfosecTrain",
-  "cities": [
-   "noida"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/noida/from-practitioner-to-ciso-building-your-path-to-cybersecurity-leadership-tickets/80004311407568"
-  ]
- },
- {
   "name": "EV Green Ads & Leads",
   "cities": [
    "bengaluru"
@@ -409,6 +396,19 @@
   ]
  },
  {
+  "name": "InfosecTrain",
+  "cities": [
+   "noida"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/noida/free-masterclass-on-how-to-audit-ai-systems-from-risk-assessment-to-audit-readiness-tickets/80008468738871"
+  ]
+ },
+ {
   "name": "OpenSourceContributionSocial",
   "cities": [
    "gurugram"
@@ -513,19 +513,6 @@
   ]
  },
  {
-  "name": "HackZ26",
-  "cities": [
-   "chennai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/chennai/hackz26-national-level-inter-collegiate-hackathon-by-csea-prize-pool-\u20b9190000/80001486864116"
-  ]
- },
- {
   "name": "Kurukshetra CEG",
   "cities": [
    "chennai"
@@ -536,6 +523,19 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/design-hacks27/200031199660403"
+  ]
+ },
+ {
+  "name": "HackZ26",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/hackz26-national-level-inter-collegiate-hackathon-by-csea-prize-pool-\u20b9190000/80001486864116"
   ]
  },
  {
