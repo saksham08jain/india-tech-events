@@ -35,20 +35,6 @@
   ]
  },
  {
-  "name": "CEDAT",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bangalore/startup-talks-by-cedat-tickets/80001766613179",
-   "https://allevents.in/bangalore/startup-stories-by-bengaluru-founders-tickets/80003203641237"
-  ]
- },
- {
   "name": "Akshu Founder Circle",
   "cities": [
    "gurugram"
@@ -136,45 +122,6 @@
   ]
  },
  {
-  "name": "EV Green Ads & Leads",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bangalore/explore-the-future-of-ev-technology-at-auto-ev-bharat-2026/200031066474308"
-  ]
- },
- {
-  "name": "Oyang India",
-  "cities": [
-   "mumbai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/mumbai/oyang-india-at-nonwoven-tech-asia-and-hygienex-asia-2026-or-simply-nonwoven-tech-asia-and-hygienex-a/200031105365042"
-  ]
- },
- {
-  "name": "Calcutta Management Association",
-  "cities": [
-   "kolkata"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/kolkata/knowledge-and-awareness-workshop-on-the-digital-personal-data-protection-act/200031153812945"
-  ]
- },
- {
   "name": "Newton School of Technology",
   "cities": [
    "gurugram"
@@ -185,6 +132,19 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/futurelab-off-script-leadership-dinner/4700031093273600"
+  ]
+ },
+ {
+  "name": "E-cell IIT Bombay",
+  "cities": [
+   "mumbai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/e-summit26-workshop-build-an-ai-native-startup-on-cloud-from-idea-to-scale-microsoft-tickets/80003014967873"
   ]
  },
  {
@@ -211,6 +171,19 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/ai-website-creation-workshop-with-wordpress-tickets/80002031293836"
+  ]
+ },
+ {
+  "name": "travarsa technology",
+  "cities": [
+   "kolkata"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/kolkata/search-engine-optimization-crash-course-andamp;-workshop-tickets/80003303863109"
   ]
  },
  {
@@ -331,6 +304,19 @@
   ]
  },
  {
+  "name": "Jetking Indore Learning Centre - Regional Office",
+  "cities": [
+   "indore"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/indore/cloud-computing-workshop/200031247139025"
+  ]
+ },
+ {
   "name": "Akanksha Reddy",
   "cities": [
    "hyderabad"
@@ -341,6 +327,19 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/cyberslay-meetup-hyderabad/100002005071256102"
+  ]
+ },
+ {
+  "name": "Makers Tribe",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/chennai-freelancers-monthly-meetup-december-2026-tickets/80002263868699"
   ]
  },
  {
@@ -380,6 +379,19 @@
   ],
   "upcoming": [
    "https://allevents.in/mumbai/bharat-20-ai-summit-and-leadership-excellence-awards-2026-tickets/80007345756206"
+  ]
+ },
+ {
+  "name": "CEDAT",
+  "cities": [
+   "bengaluru"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/bangalore/startup-stories-by-bengaluru-founders-tickets/80003203641237"
   ]
  },
  {
@@ -474,6 +486,19 @@
   ]
  },
  {
+  "name": "Aditya Bansal",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/hackfusion-ai-hackathon/4700031161238027"
+  ]
+ },
+ {
   "name": "stage-x",
   "cities": [
    "gurugram"
@@ -497,6 +522,19 @@
   ],
   "upcoming": [
    "https://allevents.in/mumbai/grand-e-com-ai-summit-2027-mumbai-tickets/80001322116348"
+  ]
+ },
+ {
+  "name": "GBS Group Marketing",
+  "cities": [
+   "mumbai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/ai-grcs-summit-india-\u00b7-2027-tickets/80004220970499"
   ]
  },
  {
