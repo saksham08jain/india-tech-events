@@ -18,20 +18,17 @@
   ]
  },
  {
-  "name": "HackerX",
+  "name": "E-cell IIT Bombay",
   "cities": [
-   "chennai",
-   "delhi"
+   "mumbai"
   ],
-  "event_count": 4,
+  "event_count": 2,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/new-delhi/hackerx-delhi-ncr-ai-employer-ticket-12-10/100001982000892022",
-   "https://allevents.in/new-delhi/hackerx-delhi-ncr-employer-ticket-12-10/100001982000892022",
-   "https://allevents.in/chennai/hackerx-chennai-ai-employer-ticket-12-17/100001980428996440",
-   "https://allevents.in/chennai/hackerx-chennai-employer-ticket-12-17/100001980428996440"
+   "https://allevents.in/mumbai/e-summit26-workshop-generative-ai-unleashed-hands-on-with-google-cloud-e-cell-iit-bombay-tickets/80002934487451",
+   "https://allevents.in/mumbai/e-summit26-workshop-build-an-ai-native-startup-on-cloud-from-idea-to-scale-microsoft-tickets/80003014967873"
   ]
  },
  {
@@ -60,6 +57,20 @@
   "upcoming": [
    "https://allevents.in/gurugram/cloud-devops-and-incident-lab-gurugram/4700031205442312",
    "https://allevents.in/gurugram/ai-agents-build-circle-gurugram/4700031150837430"
+  ]
+ },
+ {
+  "name": "HackerX",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/hackerx-chennai-ai-employer-ticket-12-17/100001980428996440",
+   "https://allevents.in/chennai/hackerx-chennai-employer-ticket-12-17/100001980428996440"
   ]
  },
  {
@@ -135,20 +146,7 @@
   ]
  },
  {
-  "name": "E-cell IIT Bombay",
-  "cities": [
-   "mumbai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/mumbai/e-summit26-workshop-build-an-ai-native-startup-on-cloud-from-idea-to-scale-microsoft-tickets/80003014967873"
-  ]
- },
- {
-  "name": "Startup Synerz",
+  "name": "E-CELL IIT Madras",
   "cities": [
    "hyderabad"
   ],
@@ -157,7 +155,7 @@
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/hyderabad/the-scale-arc-hyderabad-startup-and-founders-summit-tickets/80002121893594"
+   "https://allevents.in/hyderabad/startup-meetup-hyderabad-tickets/80009171404538"
   ]
  },
  {
@@ -171,6 +169,32 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/ai-website-creation-workshop-with-wordpress-tickets/80002031293836"
+  ]
+ },
+ {
+  "name": "COHORT 14 Indian Startup School",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/business-systems-and-processes-team-building/4700031226708956"
+  ]
+ },
+ {
+  "name": "Startup Synerz",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/the-scale-arc-hyderabad-startup-and-founders-summit-tickets/80002121893594"
   ]
  },
  {
@@ -197,19 +221,6 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/ai-makers-lab/4700031161237323"
-  ]
- },
- {
-  "name": "COHORT 14 Indian Startup School",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/business-systems-and-processes-team-building/4700031226708956"
   ]
  },
  {
@@ -457,6 +468,19 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/gen-ai-and-agentic-ai-course-with-python/80002803717870"
+  ]
+ },
+ {
+  "name": "Naitik",
+  "cities": [
+   "noida"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/noida/build-live-build-together-serverpod-hackathon/100002006182524937"
   ]
  },
  {
