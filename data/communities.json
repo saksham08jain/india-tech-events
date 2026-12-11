@@ -60,6 +60,20 @@
   ]
  },
  {
+  "name": "Quality Thought Training Institute In Hyderabad",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/free-demo-session-data-engineer-azure-training-tickets/80001461480781",
+   "https://allevents.in/hyderabad/data-analyst-training-in-hyderabad-build-your-career-with-ai-powered-data-analytics-tickets/80008200104943"
+  ]
+ },
+ {
   "name": "HackerX",
   "cities": [
    "chennai"
@@ -104,6 +118,20 @@
   ]
  },
  {
+  "name": "Kurukshetra CEG",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/design-hacks27/200031199660403",
+   "https://allevents.in/chennai/design-hacks-beyond-the-blueprint-competition/200031258537152"
+  ]
+ },
+ {
   "name": "Yugma Hackathon",
   "cities": [
    "indore"
@@ -133,19 +161,6 @@
   ]
  },
  {
-  "name": "Newton School of Technology",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/futurelab-off-script-leadership-dinner/4700031093273600"
-  ]
- },
- {
   "name": "E-CELL IIT Madras",
   "cities": [
    "hyderabad"
@@ -169,6 +184,45 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/ai-website-creation-workshop-with-wordpress-tickets/80002031293836"
+  ]
+ },
+ {
+  "name": "Quality Thought",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/free-cyber-security-blue-cloud-training-demo-in-hyderabad-12-december/100002006238381004"
+  ]
+ },
+ {
+  "name": "travarsa technology",
+  "cities": [
+   "kolkata"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/kolkata/search-engine-optimization-crash-course-andamp;-workshop-tickets/80003303863109"
+  ]
+ },
+ {
+  "name": "Sonia",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
   ]
  },
  {
@@ -198,19 +252,6 @@
   ]
  },
  {
-  "name": "travarsa technology",
-  "cities": [
-   "kolkata"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/kolkata/search-engine-optimization-crash-course-andamp;-workshop-tickets/80003303863109"
-  ]
- },
- {
   "name": "Invicta Nexus",
   "cities": [
    "gurugram"
@@ -221,19 +262,6 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/ai-makers-lab/4700031161237323"
-  ]
- },
- {
-  "name": "Sonia",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
   ]
  },
  {
@@ -572,19 +600,6 @@
   ],
   "upcoming": [
    "https://allevents.in/noida/teaching-and-learning-meetup-noida-2027/100002004112054103"
-  ]
- },
- {
-  "name": "Kurukshetra CEG",
-  "cities": [
-   "chennai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/chennai/design-hacks27/200031199660403"
   ]
  },
  {
