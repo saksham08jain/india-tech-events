@@ -2,47 +2,17 @@
  {
   "name": "NobleProg",
   "cities": [
-   "hyderabad",
-   "mumbai"
+   "hyderabad"
   ],
-  "event_count": 5,
+  "event_count": 4,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/mumbai/osint-for-cybersecurity-and-threat-intelligence/100002003393269198",
    "https://allevents.in/hyderabad/ai-finops-managing-llm-gpu-and-agentic-ai-costs/100002003559273722",
    "https://allevents.in/hyderabad/physical-ai-for-industrial-robotics/100002003559384052",
    "https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248",
    "https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898"
-  ]
- },
- {
-  "name": "E-cell IIT Bombay",
-  "cities": [
-   "mumbai"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/mumbai/e-summit26-workshop-generative-ai-unleashed-hands-on-with-google-cloud-e-cell-iit-bombay-tickets/80002934487451",
-   "https://allevents.in/mumbai/e-summit26-workshop-build-an-ai-native-startup-on-cloud-from-idea-to-scale-microsoft-tickets/80003014967873"
-  ]
- },
- {
-  "name": "Akshu Founder Circle",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/founders-meetup/4700031161239039",
-   "https://allevents.in/gurugram/founders-meetup/100002005518484775"
   ]
  },
  {
@@ -161,123 +131,6 @@
   ]
  },
  {
-  "name": "E-CELL IIT Madras",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/startup-meetup-hyderabad-tickets/80009171404538"
-  ]
- },
- {
-  "name": "Digital Badi",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/ai-website-creation-workshop-with-wordpress-tickets/80002031293836"
-  ]
- },
- {
-  "name": "Quality Thought",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/free-cyber-security-blue-cloud-training-demo-in-hyderabad-12-december/100002006238381004"
-  ]
- },
- {
-  "name": "travarsa technology",
-  "cities": [
-   "kolkata"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/kolkata/search-engine-optimization-crash-course-andamp;-workshop-tickets/80003303863109"
-  ]
- },
- {
-  "name": "Sonia",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/ai-tools-show-and-tell-claude-gemini-codex-and-openclaw/4700031093267906"
-  ]
- },
- {
-  "name": "COHORT 14 Indian Startup School",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/business-systems-and-processes-team-building/4700031226708956"
-  ]
- },
- {
-  "name": "Startup Synerz",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/the-scale-arc-hyderabad-startup-and-founders-summit-tickets/80002121893594"
-  ]
- },
- {
-  "name": "Invicta Nexus",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/ai-makers-lab/4700031161237323"
-  ]
- },
- {
-  "name": "The Product Folks",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/make-it-count-stripe-x-the-product-folks/4700031093274209"
-  ]
- },
- {
   "name": "CTF CEG Tech Forum",
   "cities": [
    "chennai"
@@ -288,6 +141,19 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/khacks/200030990841848"
+  ]
+ },
+ {
+  "name": "Oneclub.India",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/tuesday-work-from-cafe-meetup-tickets/80001625956466"
   ]
  },
  {
