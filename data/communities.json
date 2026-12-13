@@ -16,20 +16,6 @@
   ]
  },
  {
-  "name": "DevVerse",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/cloud-devops-and-incident-lab-gurugram/4700031205442312",
-   "https://allevents.in/gurugram/ai-agents-build-circle-gurugram/4700031150837430"
-  ]
- },
- {
   "name": "Quality Thought Training Institute In Hyderabad",
   "cities": [
    "hyderabad"
@@ -55,6 +41,20 @@
   "upcoming": [
    "https://allevents.in/chennai/hackerx-chennai-ai-employer-ticket-12-17/100001980428996440",
    "https://allevents.in/chennai/hackerx-chennai-employer-ticket-12-17/100001980428996440"
+  ]
+ },
+ {
+  "name": "Cohort 15 Indian Startup School",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/the-entrepreneurial-foundation-cultivating-the-founders-mindset/4700031205155249",
+   "https://allevents.in/gurugram/calculating-the-opportunity-icp-and-market-sizing/4700031205155351"
   ]
  },
  {
@@ -131,19 +131,6 @@
   ]
  },
  {
-  "name": "CTF CEG Tech Forum",
-  "cities": [
-   "chennai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/chennai/khacks/200030990841848"
-  ]
- },
- {
   "name": "Oneclub.India",
   "cities": [
    "chennai"
@@ -154,6 +141,19 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/tuesday-work-from-cafe-meetup-tickets/80001625956466"
+  ]
+ },
+ {
+  "name": "Ritesh Kumar",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/beyond-data-decisions-that-drive-growth/4700031261494010"
   ]
  },
  {
@@ -180,19 +180,6 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/voice-ai-meetup-gurgaon-voice-ai-in-customer-facing-operations/4700031161238130"
-  ]
- },
- {
-  "name": "Cohort 15 Indian Startup School",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/the-entrepreneurial-foundation-cultivating-the-founders-mindset/4700031205155249"
   ]
  },
  {
@@ -271,6 +258,19 @@
   ],
   "upcoming": [
    "https://allevents.in/mumbai/bharat-20-conclave-ai-edition-bharat-and-the-age-of-intelligence/200031059303609"
+  ]
+ },
+ {
+  "name": "DevVerse",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/ai-agents-build-circle-gurugram/4700031150837430"
   ]
  },
  {
