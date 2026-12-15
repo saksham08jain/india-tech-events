@@ -1,45 +1,6 @@
 [
  {
   "source": "devfolio",
-  "title": "Hackerz-Ember",
-  "url": "https://devfolio.co/hackathons/hackerzember",
-  "start": "2026-12-14T18:30:00+00:00",
-  "end": "2026-12-16T18:29:00+00:00",
-  "city": "unknown",
-  "city_raw": "",
-  "venue": "",
-  "organizer": "",
-  "description": "",
-  "online": true
- },
- {
-  "source": "allevents",
-  "title": "Tuesday - Work From Cafe Meetup \ud83d\ude01\ud83d\ude4c",
-  "url": "https://allevents.in/chennai/tuesday-work-from-cafe-meetup-tickets/80001625956466",
-  "start": "2026-12-15T00:00:00+00:00",
-  "end": "2026-12-15T00:00:00+00:00",
-  "city": "chennai",
-  "city_raw": "Chennai",
-  "venue": "Blume Cafe",
-  "organizer": "Oneclub.India",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Beyond Data: Decisions That Drive Growth",
-  "url": "https://allevents.in/gurugram/beyond-data-decisions-that-drive-growth/4700031261494010",
-  "start": "2026-12-15T00:00:00+00:00",
-  "end": "2026-12-15T00:00:00+00:00",
-  "city": "gurugram",
-  "city_raw": "Gurugram",
-  "venue": "Hyatt Place Gurgaon Udyog Vihar",
-  "organizer": "Ritesh Kumar",
-  "description": "",
-  "online": false
- },
- {
-  "source": "devfolio",
   "title": "Hackfinity27",
   "url": "https://devfolio.co/hackathons/hackfinity27",
   "start": "2026-12-15T19:15:00+00:00",
@@ -50,6 +11,19 @@
   "organizer": "",
   "description": "",
   "online": true
+ },
+ {
+  "source": "allevents",
+  "title": "World Data Center Summit - India",
+  "url": "https://allevents.in/hyderabad/world-data-center-summit-india/80002557113801",
+  "start": "2026-12-16T00:00:00+00:00",
+  "end": "2026-12-16T00:00:00+00:00",
+  "city": "hyderabad",
+  "city_raw": "Hyderabad",
+  "venue": "THE PARK HYDERABAD",
+  "organizer": "TraiCon Events",
+  "description": "",
+  "online": false
  },
  {
   "source": "allevents",
@@ -196,6 +170,19 @@
  },
  {
   "source": "allevents",
+  "title": "Ship Day by Airtribe: 12-Hour AI Hackathon",
+  "url": "https://allevents.in/bangalore/ship-day-by-airtribe-12-hour-ai-hackathon/3900031291688320",
+  "start": "2026-12-19T00:00:00+00:00",
+  "end": "2026-12-19T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bangalore",
+  "venue": "Quad AI School of Tech and Management: Bengaluru",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "Voice AI Mixer",
   "url": "https://allevents.in/bengaluru/voice-ai-mixer/4700031250767844",
   "start": "2026-12-19T00:00:00+00:00",
@@ -287,19 +274,6 @@
  },
  {
   "source": "allevents",
-  "title": "The HelloPM Meetup! Mumbai Edition.",
-  "url": "https://allevents.in/mumbai/the-hellopm-meetup-mumbai-edition/4700031272525949",
-  "start": "2026-12-19T00:00:00+00:00",
-  "end": "2026-12-19T00:00:00+00:00",
-  "city": "mumbai",
-  "city_raw": "Mumbai",
-  "venue": "Mumbai",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "Cyberslay Meetup - Hyderabad",
   "url": "https://allevents.in/hyderabad/cyberslay-meetup-hyderabad/100002005071256102",
   "start": "2026-12-19T00:00:00+00:00",
@@ -365,8 +339,8 @@
  },
  {
   "source": "allevents",
-  "title": "AI Builders Workbench | Noida",
-  "url": "https://allevents.in/noida/ai-builders-workbench-noida/4700031205441401",
+  "title": "The corporate meetup - delhi edition 2026",
+  "url": "https://allevents.in/noida/the-corporate-meetup-delhi-edition-2026/4700031093302350",
   "start": "2026-12-19T00:00:00+00:00",
   "end": "2026-12-19T00:00:00+00:00",
   "city": "noida",
@@ -378,8 +352,8 @@
  },
  {
   "source": "allevents",
-  "title": "The corporate meetup - delhi edition 2026",
-  "url": "https://allevents.in/noida/the-corporate-meetup-delhi-edition-2026/4700031093302350",
+  "title": "AI Builders Workbench | Noida",
+  "url": "https://allevents.in/noida/ai-builders-workbench-noida/4700031205441401",
   "start": "2026-12-19T00:00:00+00:00",
   "end": "2026-12-19T00:00:00+00:00",
   "city": "noida",
@@ -398,6 +372,19 @@
   "city": "noida",
   "city_raw": "Noida",
   "venue": "Paramount Produxts Pvt. Ltd, D163",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "The HelloPM Meetup! Mumbai Edition.",
+  "url": "https://allevents.in/mumbai/the-hellopm-meetup-mumbai-edition/4700031272525949",
+  "start": "2026-12-19T00:00:00+00:00",
+  "end": "2026-12-19T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Mumbai",
   "organizer": "",
   "description": "",
   "online": false
@@ -456,6 +443,19 @@
  },
  {
   "source": "allevents",
+  "title": "From LLM Fundamentals, Prompt Engineering to Autonomous AI Agents",
+  "url": "https://allevents.in/hyderabad/from-llm-fundamentals-prompt-engineering-to-autonomous-ai-agents/100002006736126775",
+  "start": "2026-12-20T00:00:00+00:00",
+  "end": "2026-12-20T00:00:00+00:00",
+  "city": "hyderabad",
+  "city_raw": "Hyderabad",
+  "venue": "MUST AI Caf\u00e9",
+  "organizer": "Makers Lab",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "AI Agents Build Circle | Gurugram",
   "url": "https://allevents.in/gurugram/ai-agents-build-circle-gurugram/4700031150837430",
   "start": "2026-12-20T00:00:00+00:00",
@@ -477,6 +477,32 @@
   "city_raw": "Mumbai",
   "venue": "JW Marriot Juhu Mumbai",
   "organizer": "business viewpoint magazine",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Playwright Automation with AI Agents | Practical Testing Workflow Automation",
+  "url": "https://allevents.in/hyderabad/playwright-automation-with-ai-agents-practical-testing-workflow-automation-tickets/80001580578008",
+  "start": "2026-12-21T00:00:00+00:00",
+  "end": "2026-12-21T00:00:00+00:00",
+  "city": "hyderabad",
+  "city_raw": "Hyderabad",
+  "venue": "Quality Thought",
+  "organizer": "Quality Thought Training Institute In Hyderabad",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Data Analyst + AI Agents | Automate Data Workflows & Stay Career-Ready | Live Demo",
+  "url": "https://allevents.in/hyderabad/data-analyst-ai-agents-automate-data-workflows-and-stay-career-ready-live-demo-tickets/80002827996640",
+  "start": "2026-12-21T00:00:00+00:00",
+  "end": "2026-12-21T00:00:00+00:00",
+  "city": "hyderabad",
+  "city_raw": "Hyderabad",
+  "venue": "Quality Thought, Kumar Basti, Ameerpet, Hyderabad, Telangana, India",
+  "organizer": "Quality Thought Training Institute In Hyderabad",
   "description": "",
   "online": false
  },
@@ -885,6 +911,19 @@
  },
  {
   "source": "allevents",
+  "title": "Free Masterclass on Securing AI with CompTIA SecAI+ : Exam Overview & Strategy",
+  "url": "https://allevents.in/noida/free-masterclass-on-securing-ai-with-comptia-secai-exam-overview-and-strategy-tickets/80003891627854",
+  "start": "2027-01-12T00:00:00+00:00",
+  "end": "2027-01-12T00:00:00+00:00",
+  "city": "noida",
+  "city_raw": "Noida",
+  "venue": "Noida",
+  "organizer": "InfosecTrain",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "Enterprise AI Summit Gurugram 2027",
   "url": "https://allevents.in/gurugram/enterprise-ai-summit-gurugram-2027/4700031093268917",
   "start": "2027-01-13T00:00:00+00:00",
@@ -1200,7 +1239,7 @@
   "title": "Convergence-1.0",
   "url": "https://devfolio.co/hackathons/convergence2027",
   "start": "2027-02-05T03:30:00+00:00",
-  "end": "2027-02-06T06:30:00+00:00",
+  "end": "2027-02-06T11:30:00+00:00",
   "city": "unknown",
   "city_raw": "",
   "venue": "",
@@ -1365,6 +1404,19 @@
   "online": false
  },
  {
+  "source": "devfolio",
+  "title": "Electrothon 9.0",
+  "url": "https://devfolio.co/hackathons/electrothon-9",
+  "start": "2027-03-05T06:30:00+00:00",
+  "end": "2027-03-07T07:00:00+00:00",
+  "city": "unknown",
+  "city_raw": "",
+  "venue": "",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
   "source": "allevents",
   "title": "LVC Hackathon 2027 | 24-Hour Offline Hackathon | Hyderabad",
   "url": "https://allevents.in/hyderabad/lvc-hackathon-2027-24-hour-offline-hackathon-hyderabad-tickets/80004514660782",
@@ -1426,6 +1478,19 @@
   "city_raw": "Kochi",
   "venue": "The Avenue Regent",
   "organizer": "NUS ISS",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "devfolio",
+  "title": "Hacktonix '27",
+  "url": "https://devfolio.co/hackathons/hacktonix-27",
+  "start": "2027-03-27T03:30:00+00:00",
+  "end": "2027-03-28T03:30:00+00:00",
+  "city": "unknown",
+  "city_raw": "",
+  "venue": "",
+  "organizer": "",
   "description": "",
   "online": false
  },

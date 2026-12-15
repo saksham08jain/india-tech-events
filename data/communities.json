@@ -16,6 +16,35 @@
   ]
  },
  {
+  "name": "Quality Thought Training Institute In Hyderabad",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 3,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/playwright-automation-with-ai-agents-practical-testing-workflow-automation-tickets/80001580578008",
+   "https://allevents.in/hyderabad/data-analyst-ai-agents-automate-data-workflows-and-stay-career-ready-live-demo-tickets/80002827996640",
+   "https://allevents.in/hyderabad/free-devops-multi-cloud-ai-agents-demo-session-in-hyderabad-21st-december-2026-tickets/80001306333105"
+  ]
+ },
+ {
+  "name": "TraiCon Events",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/world-data-center-summit-india/80002557113801",
+   "https://allevents.in/hyderabad/world-data-center-summit-india-tickets/80002557113801"
+  ]
+ },
+ {
   "name": "HackerX",
   "cities": [
    "chennai"
@@ -41,6 +70,20 @@
   "upcoming": [
    "https://allevents.in/gurugram/the-entrepreneurial-foundation-cultivating-the-founders-mindset/4700031205155249",
    "https://allevents.in/gurugram/calculating-the-opportunity-icp-and-market-sizing/4700031205155351"
+  ]
+ },
+ {
+  "name": "InfosecTrain",
+  "cities": [
+   "noida"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/noida/free-masterclass-on-how-to-audit-ai-systems-from-risk-assessment-to-audit-readiness-tickets/80008468738871",
+   "https://allevents.in/noida/free-masterclass-on-securing-ai-with-comptia-secai-exam-overview-and-strategy-tickets/80003891627854"
   ]
  },
  {
@@ -114,45 +157,6 @@
   "upcoming": [
    "https://allevents.in/chennai/nus-master-of-technology-mtech-preview-entrance-test-and-interview-chennai/100002001429110346",
    "https://allevents.in/kochi/nus-master-of-technology-mtech-preview-entrance-test-and-interview-kochi/100002001529481559"
-  ]
- },
- {
-  "name": "Oneclub.India",
-  "cities": [
-   "chennai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/chennai/tuesday-work-from-cafe-meetup-tickets/80001625956466"
-  ]
- },
- {
-  "name": "Ritesh Kumar",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/beyond-data-decisions-that-drive-growth/4700031261494010"
-  ]
- },
- {
-  "name": "TraiCon Events",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/world-data-center-summit-india-tickets/80002557113801"
   ]
  },
  {
@@ -247,6 +251,19 @@
   ]
  },
  {
+  "name": "Makers Lab",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/from-llm-fundamentals-prompt-engineering-to-autonomous-ai-agents/100002006736126775"
+  ]
+ },
+ {
   "name": "DevVerse",
   "cities": [
    "gurugram"
@@ -273,19 +290,6 @@
   ]
  },
  {
-  "name": "Quality Thought Training Institute In Hyderabad",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/free-devops-multi-cloud-ai-agents-demo-session-in-hyderabad-21st-december-2026-tickets/80001306333105"
-  ]
- },
- {
   "name": "CEDAT",
   "cities": [
    "bengaluru"
@@ -309,19 +313,6 @@
   ],
   "upcoming": [
    "https://allevents.in/kolkata/upgrade-your-existing-cctv-with-ai-live-security-and-workforce-monitoring-demo/200031186239114"
-  ]
- },
- {
-  "name": "InfosecTrain",
-  "cities": [
-   "noida"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/noida/free-masterclass-on-how-to-audit-ai-systems-from-risk-assessment-to-audit-readiness-tickets/80008468738871"
   ]
  },
  {
