@@ -31,20 +31,6 @@
   ]
  },
  {
-  "name": "TraiCon Events",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/world-data-center-summit-india/80002557113801",
-   "https://allevents.in/hyderabad/world-data-center-summit-india-tickets/80002557113801"
-  ]
- },
- {
   "name": "HackerX",
   "cities": [
    "chennai"
@@ -238,6 +224,19 @@
   ]
  },
  {
+  "name": "Founder Yatra",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/founder-yatra-beyond-the-ordinary-founder-stories-startup-pitching-and-networking/4700031297303935"
+  ]
+ },
+ {
   "name": "Business Viewpoint Magazine",
   "cities": [
    "mumbai"
@@ -365,6 +364,19 @@
   ],
   "upcoming": [
    "https://allevents.in/noida/build-live-build-together-serverpod-hackathon/100002006182524937"
+  ]
+ },
+ {
+  "name": "AI Mobile Coders",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/aixcelerate-2027/4700031297303631"
   ]
  },
  {
