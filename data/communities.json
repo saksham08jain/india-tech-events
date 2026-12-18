@@ -4,15 +4,16 @@
   "cities": [
    "hyderabad"
   ],
-  "event_count": 4,
+  "event_count": 5,
   "sources": [
    "allevents"
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/free-devops-multi-cloud-ai-agents-demo-session-in-hyderabad-21st-december-2026-tickets/80001306333105",
+   "https://allevents.in/hyderabad/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-tickets/80004744732403",
    "https://allevents.in/hyderabad/playwright-automation-with-ai-agents-practical-testing-workflow-automation-tickets/80001580578008",
    "https://allevents.in/hyderabad/data-analyst-ai-agents-automate-data-workflows-and-stay-career-ready-live-demo-tickets/80002827996640",
-   "https://allevents.in/hyderabad/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-tickets/80004744732403"
+   "https://allevents.in/hyderabad/servicenow-professionals-automate-your-daily-itsm-workflows-with-ai-agents-live-demo-tickets/80001722173369"
   ]
  },
  {
@@ -116,32 +117,6 @@
   "upcoming": [
    "https://allevents.in/chennai/nus-master-of-technology-mtech-preview-entrance-test-and-interview-chennai/100002001429110346",
    "https://allevents.in/kochi/nus-master-of-technology-mtech-preview-entrance-test-and-interview-kochi/100002001529481559"
-  ]
- },
- {
-  "name": "Odoo India Pvt Ltd",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/odoo-business-show-ai/80003824453250"
-  ]
- },
- {
-  "name": "Jetking Indore Learning Centre - Regional Office",
-  "cities": [
-   "indore"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/indore/cloud-computing-workshop/200031247139025"
   ]
  },
  {
@@ -285,6 +260,19 @@
   ],
   "upcoming": [
    "https://allevents.in/kolkata/upgrade-your-existing-cctv-with-ai-live-security-and-workforce-monitoring-demo/200031186239114"
+  ]
+ },
+ {
+  "name": "Startup Synerz",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/office-space-discovery-meet-tickets/80001985790277"
   ]
  },
  {
