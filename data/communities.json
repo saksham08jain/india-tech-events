@@ -4,7 +4,7 @@
   "cities": [
    "hyderabad"
   ],
-  "event_count": 5,
+  "event_count": 6,
   "sources": [
    "allevents"
   ],
@@ -13,7 +13,7 @@
    "https://allevents.in/hyderabad/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-tickets/80004744732403",
    "https://allevents.in/hyderabad/playwright-automation-with-ai-agents-practical-testing-workflow-automation-tickets/80001580578008",
    "https://allevents.in/hyderabad/data-analyst-ai-agents-automate-data-workflows-and-stay-career-ready-live-demo-tickets/80002827996640",
-   "https://allevents.in/hyderabad/servicenow-professionals-automate-your-daily-itsm-workflows-with-ai-agents-live-demo-tickets/80001722173369"
+   "https://allevents.in/hyderabad/gcp-cloud-data-engineers-automate-your-data-workflows-with-ai-agents-live-master-demo-tickets/80001386127167"
   ]
  },
  {
@@ -117,58 +117,6 @@
   "upcoming": [
    "https://allevents.in/chennai/nus-master-of-technology-mtech-preview-entrance-test-and-interview-chennai/100002001429110346",
    "https://allevents.in/kochi/nus-master-of-technology-mtech-preview-entrance-test-and-interview-kochi/100002001529481559"
-  ]
- },
- {
-  "name": "Akanksha Reddy",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/cyberslay-meetup-hyderabad/100002005071256102"
-  ]
- },
- {
-  "name": "Makers Tribe",
-  "cities": [
-   "chennai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/chennai/chennai-freelancers-monthly-meetup-december-2026-tickets/80002263868699"
-  ]
- },
- {
-  "name": "EtriqAI Developers",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/building-real-time-data-pipelines-with-apache-flink/4700031205643628"
-  ]
- },
- {
-  "name": "Founder Yatra",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/founder-yatra-beyond-the-ordinary-founder-stories-startup-pitching-and-networking/4700031297303935"
   ]
  },
  {
@@ -328,19 +276,6 @@
   ]
  },
  {
-  "name": "AI Mobile Coders",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/aixcelerate-2027/4700031297303631"
-  ]
- },
- {
   "name": "Bharat Agri Tech",
   "cities": [
    "indore"
@@ -364,6 +299,19 @@
   ],
   "upcoming": [
    "https://allevents.in/indore/8th-bharat-agritech-agri-dairy-horti-and-food-processing-expo-tickets/80002865217951"
+  ]
+ },
+ {
+  "name": "AI Mobile Coders",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/aixcelerate-2027/4700031297303631"
   ]
  },
  {
