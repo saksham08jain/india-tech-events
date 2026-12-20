@@ -4,7 +4,7 @@
   "cities": [
    "hyderabad"
   ],
-  "event_count": 6,
+  "event_count": 9,
   "sources": [
    "allevents"
   ],
@@ -12,8 +12,8 @@
    "https://allevents.in/hyderabad/free-devops-multi-cloud-ai-agents-demo-session-in-hyderabad-21st-december-2026-tickets/80001306333105",
    "https://allevents.in/hyderabad/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-tickets/80004744732403",
    "https://allevents.in/hyderabad/playwright-automation-with-ai-agents-practical-testing-workflow-automation-tickets/80001580578008",
-   "https://allevents.in/hyderabad/data-analyst-ai-agents-automate-data-workflows-and-stay-career-ready-live-demo-tickets/80002827996640",
-   "https://allevents.in/hyderabad/gcp-cloud-data-engineers-automate-your-data-workflows-with-ai-agents-live-master-demo-tickets/80001386127167"
+   "https://allevents.in/hyderabad/build-your-own-ai-agent-and-automate-your-work-master-demo-for-all-it-professionals-tickets/80002305942352",
+   "https://allevents.in/hyderabad/data-analyst-ai-agents-automate-data-workflows-and-stay-career-ready-live-demo-tickets/80002827996640"
   ]
  },
  {
@@ -30,6 +30,21 @@
    "https://allevents.in/hyderabad/physical-ai-for-industrial-robotics/100002003559384052",
    "https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248",
    "https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898"
+  ]
+ },
+ {
+  "name": "CEDAT",
+  "cities": [
+   "bengaluru"
+  ],
+  "event_count": 3,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002005765752359",
+   "https://allevents.in/bangalore/startup-stories-by-bengaluru-founders-tickets/80003203641237",
+   "https://allevents.in/bangalore/namma-bengaluru-startups-meetup-by-cedat-tickets/80006472081053"
   ]
  },
  {
@@ -120,55 +135,17 @@
   ]
  },
  {
-  "name": "Business Viewpoint Magazine",
-  "cities": [
-   "mumbai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/mumbai/bharat-20-conclave-ai-edition-bharat-and-the-age-of-intelligence/200031059303609"
-  ]
- },
- {
-  "name": "Makers Lab",
+  "name": "Trade Fairs",
   "cities": [
    "hyderabad"
   ],
-  "event_count": 1,
+  "event_count": 2,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/hyderabad/from-llm-fundamentals-prompt-engineering-to-autonomous-ai-agents/100002006736126775"
-  ]
- },
- {
-  "name": "DevVerse",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/ai-agents-build-circle-gurugram/4700031150837430"
-  ]
- },
- {
-  "name": "business viewpoint magazine",
-  "cities": [
-   "mumbai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/mumbai/bharat-20-ai-summit-and-leadership-excellence-awards-2026-tickets/80007345756206"
+   "https://allevents.in/hyderabad/autotechnicia-2027/200031303846238",
+   "https://allevents.in/hyderabad/india-stone-and-tech-expo-2027/200031018032848"
   ]
  },
  {
@@ -182,19 +159,6 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/calculating-the-opportunity-icp-and-market-sizing/4700031205155351"
-  ]
- },
- {
-  "name": "CEDAT",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bangalore/startup-stories-by-bengaluru-founders-tickets/80003203641237"
   ]
  },
  {
@@ -276,6 +240,19 @@
   ]
  },
  {
+  "name": "AI Mobile Coders",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/aixcelerate-2027/4700031297303631"
+  ]
+ },
+ {
   "name": "Bharat Agri Tech",
   "cities": [
    "indore"
@@ -299,19 +276,6 @@
   ],
   "upcoming": [
    "https://allevents.in/indore/8th-bharat-agritech-agri-dairy-horti-and-food-processing-expo-tickets/80002865217951"
-  ]
- },
- {
-  "name": "AI Mobile Coders",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/aixcelerate-2027/4700031297303631"
   ]
  },
  {
@@ -377,6 +341,19 @@
   ],
   "upcoming": [
    "https://allevents.in/noida/teaching-and-learning-meetup-noida-2027/100002004112054103"
+  ]
+ },
+ {
+  "name": "Version IT",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/python-full-stack-training-in-hyderabad-free-demo-session-by-version-it/100002007336117363"
   ]
  },
  {
@@ -484,6 +461,19 @@
   ]
  },
  {
+  "name": "Maxpo Exhibitions",
+  "cities": [
+   "mumbai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/future-data-center-summit/100002007198121614"
+  ]
+ },
+ {
   "name": "UNITED EXPO ORGANIZASYION VE TICARET LIMITED IRKETI",
   "cities": [
    "hyderabad"
@@ -494,19 +484,6 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/leaf-tech-expo/100001988466084587"
-  ]
- },
- {
-  "name": "Johannes J H Paulides",
-  "cities": [
-   "chennai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/chennai/8th-international-conference-on-cloud-computing-and-iot-ccciot-2027-tickets/80006203990584"
   ]
  },
  {
@@ -523,16 +500,16 @@
   ]
  },
  {
-  "name": "Trade Fairs",
+  "name": "Johannes J H Paulides",
   "cities": [
-   "hyderabad"
+   "chennai"
   ],
   "event_count": 1,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/hyderabad/india-stone-and-tech-expo-2027/200031018032848"
+   "https://allevents.in/chennai/8th-international-conference-on-cloud-computing-and-iot-ccciot-2027-tickets/80006203990584"
   ]
  }
 ]
