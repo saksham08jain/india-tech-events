@@ -1,22 +1,5 @@
 [
  {
-  "name": "Quality Thought Training Institute In Hyderabad",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 9,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/free-devops-multi-cloud-ai-agents-demo-session-in-hyderabad-21st-december-2026-tickets/80001306333105",
-   "https://allevents.in/hyderabad/data-scientists-automate-your-end-to-end-workflow-with-coding-agents-live-course-demo-tickets/80004744732403",
-   "https://allevents.in/hyderabad/playwright-automation-with-ai-agents-practical-testing-workflow-automation-tickets/80001580578008",
-   "https://allevents.in/hyderabad/build-your-own-ai-agent-and-automate-your-work-master-demo-for-all-it-professionals-tickets/80002305942352",
-   "https://allevents.in/hyderabad/data-analyst-ai-agents-automate-data-workflows-and-stay-career-ready-live-demo-tickets/80002827996640"
-  ]
- },
- {
   "name": "NobleProg",
   "cities": [
    "hyderabad"
@@ -30,21 +13,6 @@
    "https://allevents.in/hyderabad/physical-ai-for-industrial-robotics/100002003559384052",
    "https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248",
    "https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898"
-  ]
- },
- {
-  "name": "CEDAT",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 3,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002005765752359",
-   "https://allevents.in/bangalore/startup-stories-by-bengaluru-founders-tickets/80003203641237",
-   "https://allevents.in/bangalore/namma-bengaluru-startups-meetup-by-cedat-tickets/80006472081053"
   ]
  },
  {
@@ -149,16 +117,29 @@
   ]
  },
  {
-  "name": "Cohort 15 Indian Startup School",
+  "name": "CEDAT",
   "cities": [
-   "gurugram"
+   "bengaluru"
   ],
   "event_count": 1,
   "sources": [
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/gurugram/calculating-the-opportunity-icp-and-market-sizing/4700031205155351"
+   "https://allevents.in/bangalore/namma-bengaluru-startups-meetup-by-cedat-tickets/80006472081053"
+  ]
+ },
+ {
+  "name": "Quality Thought Training Institute In Hyderabad",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/start-your-cyber-security-career-with-quality-thought-training-institute-in-hyderabad-tickets/80001266562634"
   ]
  },
  {
@@ -328,6 +309,19 @@
   ],
   "upcoming": [
    "https://allevents.in/mumbai/ai-grcs-summit-india-\u00b7-2027-tickets/80004220970499"
+  ]
+ },
+ {
+  "name": "The Creator Circle",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/instagram-creators-online-meetup/4700031317433640"
   ]
  },
  {
