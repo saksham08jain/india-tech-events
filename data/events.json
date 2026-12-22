@@ -1,84 +1,6 @@
 [
  {
   "source": "allevents",
-  "title": "Namma Bengaluru Startups Meetup by CEDAT",
-  "url": "https://allevents.in/bangalore/namma-bengaluru-startups-meetup-by-cedat-tickets/80006472081053",
-  "start": "2026-12-22T00:00:00+00:00",
-  "end": "2026-12-22T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bangalore",
-  "venue": "Kaarya Shared Workspaces",
-  "organizer": "CEDAT",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Start Your Cyber Security Career with Quality Thought Training Institute in Hyderabad",
-  "url": "https://allevents.in/hyderabad/start-your-cyber-security-career-with-quality-thought-training-institute-in-hyderabad-tickets/80001266562634",
-  "start": "2026-12-22T00:00:00+00:00",
-  "end": "2026-12-22T00:00:00+00:00",
-  "city": "hyderabad",
-  "city_raw": "Hyderabad",
-  "venue": "Quality Thought",
-  "organizer": "Quality Thought Training Institute In Hyderabad",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "AI in Bioinformatics and Healthcare",
-  "url": "https://allevents.in/chennai/ai-in-bioinformatics-and-healthcare/4100031147201310",
-  "start": "2026-12-22T00:00:00+00:00",
-  "end": "2026-12-26T00:00:00+00:00",
-  "city": "chennai",
-  "city_raw": "Chennai",
-  "venue": "IIT Madras Research Park",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Drone Technology - 40 Hours Winter Bootcamp Program'26",
-  "url": "https://allevents.in/chennai/drone-technology-40-hours-winter-bootcamp-program26/4100031147201411",
-  "start": "2026-12-22T00:00:00+00:00",
-  "end": "2026-12-26T00:00:00+00:00",
-  "city": "chennai",
-  "city_raw": "Chennai",
-  "venue": "IIT Madras Research Park",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Upgrade Your Existing CCTV With AI: Live Security & Workforce Monitoring Demo",
-  "url": "https://allevents.in/kolkata/upgrade-your-existing-cctv-with-ai-live-security-and-workforce-monitoring-demo/200031186239114",
-  "start": "2026-12-22T00:00:00+00:00",
-  "end": null,
-  "city": "kolkata",
-  "city_raw": "Kolkata",
-  "venue": "18th Floor, Module 1, Imagine Tech Park, DP Block, Sector V, Bidhannagar, Kolkata, India 700091, West Bengal",
-  "organizer": "Techno Exponent",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Free Masterclass on How to Audit AI Systems: From Risk Assessment to Audit Readiness",
-  "url": "https://allevents.in/noida/free-masterclass-on-how-to-audit-ai-systems-from-risk-assessment-to-audit-readiness-tickets/80008468738871",
-  "start": "2026-12-22T00:00:00+00:00",
-  "end": "2026-12-22T00:00:00+00:00",
-  "city": "noida",
-  "city_raw": "Noida",
-  "venue": "Noida",
-  "organizer": "InfosecTrain",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "Deloitte Tohmatsu Morning Pitch India - December 2026 Edition - Infrastructure and Environment impact Deep tech",
   "url": "https://allevents.in/bengaluru/deloitte-tohmatsu-morning-pitch-india-december-2026-edition-infrastructure-and-environment-impact-de/4700031244246452",
   "start": "2026-12-23T00:00:00+00:00",
@@ -325,6 +247,19 @@
   "online": false
  },
  {
+  "source": "devfolio",
+  "title": "hack-mas",
+  "url": "https://devfolio.co/hackathons/hack-mas",
+  "start": "2026-12-29T03:30:00+00:00",
+  "end": "2026-12-30T15:30:00+00:00",
+  "city": "unknown",
+  "city_raw": "",
+  "venue": "",
+  "organizer": "",
+  "description": "",
+  "online": true
+ },
+ {
   "source": "allevents",
   "title": "Hack-Heist Hackathon",
   "url": "https://allevents.in/noida/hack-heist-hackathon/4700031282045437",
@@ -416,6 +351,19 @@
   "online": false
  },
  {
+  "source": "allevents",
+  "title": "Startup Stories by Bengaluru Founders",
+  "url": "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002005765752359",
+  "start": "2027-01-06T00:00:00+00:00",
+  "end": "2027-01-06T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bengaluru",
+  "venue": "Institute of Product Leadership | Executive MBA, Product Management Certification",
+  "organizer": "CEDAT",
+  "description": "",
+  "online": false
+ },
+ {
   "source": "devfolio",
   "title": "Startup Sengal 2027",
   "url": "https://devfolio.co/hackathons/startup-sengal-2026",
@@ -502,6 +450,19 @@
   "city": "bengaluru",
   "city_raw": "Bengaluru",
   "venue": "Bengaluru",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "World Models Overnight Hackathon",
+  "url": "https://allevents.in/bengaluru/world-models-overnight-hackathon/4700031330855409",
+  "start": "2027-01-09T00:00:00+00:00",
+  "end": "2027-01-10T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bengaluru",
+  "venue": "1. Take lift on the right side 2. Event is on the 4th Floor Its a commercial building on 27th Main Road with a restaurant named \"Food Paradise\" on the ground floor. Enter the building and take lift to 4th floor.",
   "organizer": "",
   "description": "",
   "online": false
@@ -801,6 +762,19 @@
   "city": "unknown",
   "city_raw": "",
   "venue": "",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Instagram Creators (Online Meetup)",
+  "url": "https://allevents.in/mumbai/instagram-creators-online-meetup/4700031317438454",
+  "start": "2027-01-23T00:00:00+00:00",
+  "end": "2027-01-23T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Mumbai",
   "organizer": "",
   "description": "",
   "online": false

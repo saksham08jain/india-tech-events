@@ -16,20 +16,6 @@
   ]
  },
  {
-  "name": "InfosecTrain",
-  "cities": [
-   "noida"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/noida/free-masterclass-on-how-to-audit-ai-systems-from-risk-assessment-to-audit-readiness-tickets/80008468738871",
-   "https://allevents.in/noida/free-masterclass-on-securing-ai-with-comptia-secai-exam-overview-and-strategy-tickets/80003891627854"
-  ]
- },
- {
   "name": "BlaBla Language Exchange - India",
   "cities": [
    "delhi",
@@ -117,45 +103,6 @@
   ]
  },
  {
-  "name": "CEDAT",
-  "cities": [
-   "bengaluru"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/bangalore/namma-bengaluru-startups-meetup-by-cedat-tickets/80006472081053"
-  ]
- },
- {
-  "name": "Quality Thought Training Institute In Hyderabad",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/start-your-cyber-security-career-with-quality-thought-training-institute-in-hyderabad-tickets/80001266562634"
-  ]
- },
- {
-  "name": "Techno Exponent",
-  "cities": [
-   "kolkata"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/kolkata/upgrade-your-existing-cctv-with-ai-live-security-and-workforce-monitoring-demo/200031186239114"
-  ]
- },
- {
   "name": "Startup Synerz",
   "cities": [
    "hyderabad"
@@ -221,6 +168,19 @@
   ]
  },
  {
+  "name": "CEDAT",
+  "cities": [
+   "bengaluru"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002005765752359"
+  ]
+ },
+ {
   "name": "AI Mobile Coders",
   "cities": [
    "gurugram"
@@ -270,6 +230,19 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/hackfusion-ai-hackathon/4700031161238027"
+  ]
+ },
+ {
+  "name": "InfosecTrain",
+  "cities": [
+   "noida"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/noida/free-masterclass-on-securing-ai-with-comptia-secai-exam-overview-and-strategy-tickets/80003891627854"
   ]
  },
  {
