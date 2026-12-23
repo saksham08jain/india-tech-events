@@ -1,58 +1,6 @@
 [
  {
   "source": "allevents",
-  "title": "Deloitte Tohmatsu Morning Pitch India - December 2026 Edition - Infrastructure and Environment impact Deep tech",
-  "url": "https://allevents.in/bengaluru/deloitte-tohmatsu-morning-pitch-india-december-2026-edition-infrastructure-and-environment-impact-de/4700031244246452",
-  "start": "2026-12-23T00:00:00+00:00",
-  "end": "2026-12-23T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bengaluru",
-  "venue": "Bengaluru",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "EdTech Founders Mixer (Mumbai)",
-  "url": "https://allevents.in/mumbai/edtech-founders-mixer-mumbai/4700031093436047",
-  "start": "2026-12-23T00:00:00+00:00",
-  "end": "2026-12-23T00:00:00+00:00",
-  "city": "mumbai",
-  "city_raw": "Mumbai",
-  "venue": "Mumbai",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Office Space Discovery Meet",
-  "url": "https://allevents.in/hyderabad/office-space-discovery-meet-tickets/80001985790277",
-  "start": "2026-12-23T00:00:00+00:00",
-  "end": "2026-12-23T00:00:00+00:00",
-  "city": "hyderabad",
-  "city_raw": "Hyderabad",
-  "venue": "NanoSpace Coworking Nanakramguda Branch, Madhava Reddy Colony, Gachibowli, Hyderabad, Telangana, India",
-  "organizer": "Startup Synerz",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Open Source Contribution Social | Gurugram",
-  "url": "https://allevents.in/gurugram/open-source-contribution-social-gurugram/4700031150840040",
-  "start": "2026-12-23T00:00:00+00:00",
-  "end": "2026-12-23T00:00:00+00:00",
-  "city": "gurugram",
-  "city_raw": "Gurugram",
-  "venue": "Gurugram",
-  "organizer": "OpenSourceContributionSocial",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "AI Agents Build Circle | Noida",
   "url": "https://allevents.in/noida/ai-agents-build-circle-noida/4700031150836928",
   "start": "2026-12-24T00:00:00+00:00",
@@ -247,19 +195,6 @@
   "online": false
  },
  {
-  "source": "devfolio",
-  "title": "hack-mas",
-  "url": "https://devfolio.co/hackathons/hack-mas",
-  "start": "2026-12-29T03:30:00+00:00",
-  "end": "2026-12-30T15:30:00+00:00",
-  "city": "unknown",
-  "city_raw": "",
-  "venue": "",
-  "organizer": "",
-  "description": "",
-  "online": true
- },
- {
   "source": "allevents",
   "title": "Hack-Heist Hackathon",
   "url": "https://allevents.in/noida/hack-heist-hackathon/4700031282045437",
@@ -271,6 +206,19 @@
   "organizer": "",
   "description": "",
   "online": false
+ },
+ {
+  "source": "devfolio",
+  "title": "hack-mas",
+  "url": "https://devfolio.co/hackathons/hack-mas",
+  "start": "2026-12-30T03:30:00+00:00",
+  "end": "2026-12-31T15:30:00+00:00",
+  "city": "unknown",
+  "city_raw": "",
+  "venue": "",
+  "organizer": "",
+  "description": "",
+  "online": true
  },
  {
   "source": "allevents",
@@ -320,6 +268,19 @@
   "city": "unknown",
   "city_raw": "",
   "venue": "",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Codex Community Hackathon \u2013 Mumbai",
+  "url": "https://allevents.in/mumbai/codex-community-hackathon-mumbai/4700031349756208",
+  "start": "2027-01-03T00:00:00+00:00",
+  "end": "2027-01-03T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Mumbai",
   "organizer": "",
   "description": "",
   "online": false
@@ -469,6 +430,19 @@
  },
  {
   "source": "allevents",
+  "title": "AI Marketing Circle: 4th Edition",
+  "url": "https://allevents.in/hyderabad/ai-marketing-circle-4th-edition-tickets/80002612052019",
+  "start": "2027-01-09T00:00:00+00:00",
+  "end": "2027-01-09T00:00:00+00:00",
+  "city": "hyderabad",
+  "city_raw": "Hyderabad",
+  "venue": "CloudMellow",
+  "organizer": "iDoneSEO",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "AIXcelerate 2027",
   "url": "https://allevents.in/gurugram/aixcelerate-2027/4700031297303631",
   "start": "2027-01-09T00:00:00+00:00",
@@ -586,6 +560,19 @@
  },
  {
   "source": "allevents",
+  "title": "AI in Ethical Hacking: How Artificial Intelligence Is Transforming Cybersecurity",
+  "url": "https://allevents.in/noida/ai-in-ethical-hacking-how-artificial-intelligence-is-transforming-cybersecurity-tickets/80001211128704",
+  "start": "2027-01-13T00:00:00+00:00",
+  "end": "2027-01-13T00:00:00+00:00",
+  "city": "noida",
+  "city_raw": "Noida",
+  "venue": "Noida",
+  "organizer": "InfosecTrain",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "Indore Industrial Engineering & Manufacturing Expo",
   "url": "https://allevents.in/indore/indore-industrial-engineering-and-manufacturing-expo/3700030983928714",
   "start": "2027-01-14T00:00:00+00:00",
@@ -645,6 +632,19 @@
   "city": "mumbai",
   "city_raw": "Mumbai",
   "venue": "Mumbai",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "MUG Delhi JAN 2027 - Inside Agentic AI: Multi-Agent Systems, Memory & Infrastructure.",
+  "url": "https://allevents.in/noida/mug-delhi-jan-2027-inside-agentic-ai-multi-agent-systems-memory-and-infrastructure/4700031349719757",
+  "start": "2027-01-16T00:00:00+00:00",
+  "end": "2027-01-16T00:00:00+00:00",
+  "city": "noida",
+  "city_raw": "Noida",
+  "venue": "Microsoft India (R&D) Pvt. Ltd.,",
   "organizer": "",
   "description": "",
   "online": false
@@ -769,19 +769,6 @@
  {
   "source": "allevents",
   "title": "Instagram Creators (Online Meetup)",
-  "url": "https://allevents.in/mumbai/instagram-creators-online-meetup/4700031317438454",
-  "start": "2027-01-23T00:00:00+00:00",
-  "end": "2027-01-23T00:00:00+00:00",
-  "city": "mumbai",
-  "city_raw": "Mumbai",
-  "venue": "Mumbai",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "Instagram Creators (Online Meetup)",
   "url": "https://allevents.in/gurugram/instagram-creators-online-meetup/4700031317433640",
   "start": "2027-01-23T00:00:00+00:00",
   "end": "2027-01-23T00:00:00+00:00",
@@ -789,6 +776,19 @@
   "city_raw": "Gurugram",
   "venue": "Gurugram",
   "organizer": "The Creator Circle",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Instagram Creators (Online Meetup)",
+  "url": "https://allevents.in/mumbai/instagram-creators-online-meetup/4700031317438454",
+  "start": "2027-01-23T00:00:00+00:00",
+  "end": "2027-01-23T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "Mumbai",
+  "organizer": "",
   "description": "",
   "online": false
  },
@@ -958,6 +958,19 @@
   "city_raw": "",
   "venue": "",
   "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Generative AI Training in Hyderabad \u2013 Practical Learning by Version IT",
+  "url": "https://allevents.in/hyderabad/generative-ai-training-in-hyderabad-practical-learning-by-version-it/100002007550766384",
+  "start": "2027-01-31T00:00:00+00:00",
+  "end": "2027-02-07T00:00:00+00:00",
+  "city": "hyderabad",
+  "city_raw": "Hyderabad",
+  "venue": "Bata Shoe Store - Gurudwara Ln, Ameerpet",
+  "organizer": "Version IT",
   "description": "",
   "online": false
  },
@@ -1140,6 +1153,19 @@
   "city_raw": "Mumbai",
   "venue": "Fairmont Mumbai",
   "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "AI Build Lab Noida 2027 | What Do AI Models Actually Lose When You Compress Them?",
+  "url": "https://allevents.in/noida/ai-build-lab-noida-2027-what-do-ai-models-actually-lose-when-you-compress-them-tickets/80002910705803",
+  "start": "2027-02-27T00:00:00+00:00",
+  "end": "2027-02-27T00:00:00+00:00",
+  "city": "noida",
+  "city_raw": "Noida",
+  "venue": "Amigo",
+  "organizer": "Klizer AI Club",
   "description": "",
   "online": false
  },

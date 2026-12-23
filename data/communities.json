@@ -46,6 +46,34 @@
   ]
  },
  {
+  "name": "InfosecTrain",
+  "cities": [
+   "noida"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/noida/free-masterclass-on-securing-ai-with-comptia-secai-exam-overview-and-strategy-tickets/80003891627854",
+   "https://allevents.in/noida/ai-in-ethical-hacking-how-artificial-intelligence-is-transforming-cybersecurity-tickets/80001211128704"
+  ]
+ },
+ {
+  "name": "Version IT",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/python-full-stack-training-in-hyderabad-free-demo-session-by-version-it/100002007336117363",
+   "https://allevents.in/hyderabad/generative-ai-training-in-hyderabad-practical-learning-by-version-it/100002007550766384"
+  ]
+ },
+ {
   "name": "Kurukshetra CEG",
   "cities": [
    "chennai"
@@ -103,32 +131,6 @@
   ]
  },
  {
-  "name": "Startup Synerz",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/office-space-discovery-meet-tickets/80001985790277"
-  ]
- },
- {
-  "name": "OpenSourceContributionSocial",
-  "cities": [
-   "gurugram"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/gurugram/open-source-contribution-social-gurugram/4700031150840040"
-  ]
- },
- {
   "name": "Quality Thought (The Global Skilling Company",
   "cities": [
    "hyderabad"
@@ -181,6 +183,19 @@
   ]
  },
  {
+  "name": "iDoneSEO",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/ai-marketing-circle-4th-edition-tickets/80002612052019"
+  ]
+ },
+ {
   "name": "AI Mobile Coders",
   "cities": [
    "gurugram"
@@ -230,19 +245,6 @@
   ],
   "upcoming": [
    "https://allevents.in/gurugram/hackfusion-ai-hackathon/4700031161238027"
-  ]
- },
- {
-  "name": "InfosecTrain",
-  "cities": [
-   "noida"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/noida/free-masterclass-on-securing-ai-with-comptia-secai-exam-overview-and-strategy-tickets/80003891627854"
   ]
  },
  {
@@ -311,19 +313,6 @@
   ]
  },
  {
-  "name": "Version IT",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/python-full-stack-training-in-hyderabad-free-demo-session-by-version-it/100002007336117363"
-  ]
- },
- {
   "name": "HackZ26",
   "cities": [
    "chennai"
@@ -386,6 +375,19 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/8th-international-conference-on-machine-learning-and-soft-computing-mlsc-2027/80001536149924"
+  ]
+ },
+ {
+  "name": "Klizer AI Club",
+  "cities": [
+   "noida"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/noida/ai-build-lab-noida-2027-what-do-ai-models-actually-lose-when-you-compress-them-tickets/80002910705803"
   ]
  },
  {
