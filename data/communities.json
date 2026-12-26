@@ -1,50 +1,5 @@
 [
  {
-  "name": "NobleProg",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 4,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/ai-finops-managing-llm-gpu-and-agentic-ai-costs/100002003559273722",
-   "https://allevents.in/hyderabad/physical-ai-for-industrial-robotics/100002003559384052",
-   "https://allevents.in/hyderabad/enterprise-ai-agents-with-mcp-tools-and-human-approval/100002003559115248",
-   "https://allevents.in/hyderabad/model-based-systems-engineering-with-sysml/100002003559666898"
-  ]
- },
- {
-  "name": "Quality Thought Training Institute In Hyderabad",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/global-soc-workshop-in-hyderabad-cyber-security-with-ai-quality-thought-tickets/80002474966399",
-   "https://allevents.in/hyderabad/gen-ai-testing-training-ai-powered-software-testing-quality-thought-tickets/80003644209069"
-  ]
- },
- {
-  "name": "BlaBla Language Exchange - India",
-  "cities": [
-   "delhi",
-   "jaipur"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/new-delhi/make-friends-and-photowalk-meetup/200029749790900",
-   "https://allevents.in/jaipur/digital-nomad-meetup-jaipur-registration-is-mandatory/200028932927039"
-  ]
- },
- {
   "name": "Quality Thought",
   "cities": [
    "hyderabad"
@@ -159,19 +114,6 @@
   ]
  },
  {
-  "name": "Quality Thought (The Global Skilling Company",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/ready-to-build-your-career-in-devops-and-multi-cloud-engineering/100002004879094341"
-  ]
- },
- {
   "name": "Sai Elite India Vein",
   "cities": [
    "chennai"
@@ -182,6 +124,32 @@
   ],
   "upcoming": [
    "https://allevents.in/chennai/tech-elite-indian-award-tickets/80003710336824"
+  ]
+ },
+ {
+  "name": "Quality Thought Training Institute In Hyderabad",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/gen-ai-testing-training-ai-powered-software-testing-quality-thought-tickets/80003644209069"
+  ]
+ },
+ {
+  "name": "BlaBla Language Exchange - India",
+  "cities": [
+   "jaipur"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/jaipur/digital-nomad-meetup-jaipur-registration-is-mandatory/200028932927039"
   ]
  },
  {
