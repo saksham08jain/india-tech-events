@@ -1,34 +1,5 @@
 [
  {
-  "name": "Quality Thought Training Institute In Hyderabad",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 3,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/data-science-training-in-hyderabad-online-and-offline-quality-thought-tickets/80001840423409",
-   "https://allevents.in/hyderabad/identity-and-access-management-iam-training-cybersecurity-quality-thought-tickets/80002604548239",
-   "https://allevents.in/hyderabad/gen-ai-testing-training-ai-powered-software-testing-quality-thought-tickets/80003644209069"
-  ]
- },
- {
-  "name": "Quality Thought",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 2,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/free-data-science-with-ai-demo-machine-learning-and-real-world-projects/100002007697732965",
-   "https://allevents.in/hyderabad/cyber-security-with-ai-free-live-demo-build-a-future-proof-career/100002007799274679"
-  ]
- },
- {
   "name": "Indian Principals Network- IPN Foundation",
   "cities": [
    "hyderabad",
@@ -139,6 +110,19 @@
   ],
   "upcoming": [
    "https://allevents.in/jaipur/digital-nomad-meetup-jaipur-registration-is-mandatory/200028932927039"
+  ]
+ },
+ {
+  "name": "Quality Thought Training Institute In Hyderabad",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/cyber-security-training-in-hyderabad-online-and-offline-quality-thought-tickets/80002866640249"
   ]
  },
  {
@@ -272,6 +256,19 @@
   ]
  },
  {
+  "name": "EtriqAI Developers",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/cognee-lab-meetup-ai-memory-in-action/4700031349723017"
+  ]
+ },
+ {
   "name": "Bharat Agri Tech",
   "cities": [
    "indore"
@@ -402,6 +399,19 @@
   ]
  },
  {
+  "name": "Sai Elite India Vein",
+  "cities": [
+   "chennai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/chennai/tech-elite-indian-award-tickets/80003710336824"
+  ]
+ },
+ {
   "name": "HackZ26",
   "cities": [
    "chennai"
@@ -480,7 +490,7 @@
   ]
  },
  {
-  "name": "AlGlorythm",
+  "name": "The Shape of Work powered by SpringVerify",
   "cities": [
    "gurugram"
   ],
@@ -489,7 +499,7 @@
    "allevents"
   ],
   "upcoming": [
-   "https://allevents.in/gurugram/fishpossible-the-tinyfish-hackathon/4700031099917804"
+   "https://allevents.in/gurugram/tsow-hr-meetup-in-gurugram/4700031360419753"
   ]
  },
  {
@@ -503,6 +513,19 @@
   ],
   "upcoming": [
    "https://allevents.in/noida/ai-build-lab-noida-2027-what-do-ai-models-actually-lose-when-you-compress-them-tickets/80002910705803"
+  ]
+ },
+ {
+  "name": "AlGlorythm",
+  "cities": [
+   "gurugram"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/gurugram/fishpossible-the-tinyfish-hackathon/4700031099917804"
   ]
  },
  {
