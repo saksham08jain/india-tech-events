@@ -204,6 +204,32 @@
   ]
  },
  {
+  "name": "Quality Thought",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/free-data-science-demo-unlock-your-future-in-ai-and-machine-learning/100002008139546441"
+  ]
+ },
+ {
+  "name": "Bhanu Teja Loya",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/confused-about-your-data-analyst-career-join-our-free-demo-and-discover-the-right-career-roadmap-tic/80003409846247"
+  ]
+ },
+ {
   "name": "CEDAT",
   "cities": [
    "bengaluru"
@@ -214,6 +240,19 @@
   ],
   "upcoming": [
    "https://allevents.in/bengaluru/startup-stories-by-bengaluru-founders/100002005765752359"
+  ]
+ },
+ {
+  "name": "The Gen Academy",
+  "cities": [
+   "bengaluru"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/bangalore/ai-builder-summit-the-gen-academy/80001684972551"
   ]
  },
  {
@@ -269,19 +308,6 @@
   ]
  },
  {
-  "name": "MOJO CAPITAL",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/global-startups-club-startup-networking-hyderabad-9-january-2027/80004620288176"
-  ]
- },
- {
   "name": "AI Mobile Coders",
   "cities": [
    "gurugram"
@@ -331,6 +357,19 @@
   ],
   "upcoming": [
    "https://allevents.in/indore/8th-bharat-agritech-agri-dairy-horti-and-food-processing-expo-tickets/80002865217951"
+  ]
+ },
+ {
+  "name": "MOJO CAPITAL",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/global-startups-club-startup-networking-hyderabad-9-january-2027/80004620288176"
   ]
  },
  {
