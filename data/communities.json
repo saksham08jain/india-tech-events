@@ -15,6 +15,21 @@
   ]
  },
  {
+  "name": "MOJO CAPITAL",
+  "cities": [
+   "gurugram",
+   "hyderabad"
+  ],
+  "event_count": 2,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/global-startups-club-startup-networking-hyderabad-9-january-2027/80004620288176",
+   "https://allevents.in/gurugram/global-startups-club-startup-networking-gurugram-23-january-2027/80003855087664"
+  ]
+ },
+ {
   "name": "InfosecTrain",
   "cities": [
    "noida"
@@ -97,19 +112,6 @@
   "upcoming": [
    "https://allevents.in/hyderabad/autotechnicia-2027/200031303846238",
    "https://allevents.in/hyderabad/india-stone-and-tech-expo-2027/200031018032848"
-  ]
- },
- {
-  "name": "Adhyapan",
-  "cities": [
-   "jaipur"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/jaipur/ai-sikho-ai-se/200031379730314"
   ]
  },
  {
@@ -360,19 +362,6 @@
   ]
  },
  {
-  "name": "MOJO CAPITAL",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/global-startups-club-startup-networking-hyderabad-9-january-2027/80004620288176"
-  ]
- },
- {
   "name": "Aditya Bansal",
   "cities": [
    "gurugram"
@@ -425,6 +414,19 @@
   ]
  },
  {
+  "name": "Moinee Foundation",
+  "cities": [
+   "jaipur"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/jaipur/robotsav-2027-national-robotics-and-innovation-festival-tickets/80001689474100"
+  ]
+ },
+ {
   "name": "GBS Group Marketing",
   "cities": [
    "mumbai"
@@ -435,6 +437,19 @@
   ],
   "upcoming": [
    "https://allevents.in/mumbai/ai-grcs-summit-india-\u00b7-2027-tickets/80004220970499"
+  ]
+ },
+ {
+  "name": "Digital Telangana",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/hyderabads-first-university-certification-program-in-ux-design/200031412048950"
   ]
  },
  {

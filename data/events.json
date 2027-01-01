@@ -1,31 +1,5 @@
 [
  {
-  "source": "allevents",
-  "title": "International Conference on VLSI Design",
-  "url": "https://allevents.in/bangalore/international-conference-on-vlsi-design/3700030974836709",
-  "start": "2027-01-01T00:00:00+00:00",
-  "end": "2027-01-05T00:00:00+00:00",
-  "city": "bengaluru",
-  "city_raw": "Bangalore",
-  "venue": "Sheraton Grand Bengaluru Whitefield Hotel &amp; Convention Center",
-  "organizer": "",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
-  "title": "AI Sikho AI se",
-  "url": "https://allevents.in/jaipur/ai-sikho-ai-se/200031379730314",
-  "start": "2027-01-01T00:00:00+00:00",
-  "end": null,
-  "city": "jaipur",
-  "city_raw": "Jaipur",
-  "venue": "165, Himmat Nagar,Tonk Road, 302018",
-  "organizer": "Adhyapan",
-  "description": "",
-  "online": false
- },
- {
   "source": "devfolio",
   "title": "HorizonFest 2027",
   "url": "https://devfolio.co/hackathons/horizonfest2027",
@@ -34,6 +8,32 @@
   "city": "unknown",
   "city_raw": "",
   "venue": "",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "How Founders Use AI : Bengaluru HSR edition",
+  "url": "https://allevents.in/bengaluru/how-founders-use-ai-bengaluru-hsr-edition/4700031390296926",
+  "start": "2027-01-02T00:00:00+00:00",
+  "end": "2027-01-02T00:00:00+00:00",
+  "city": "bengaluru",
+  "city_raw": "Bengaluru",
+  "venue": "UrbanVault HSR Layout 477",
+  "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "How Founders Use AI : Mumbai edition",
+  "url": "https://allevents.in/mumbai/how-founders-use-ai-mumbai-edition/4700031390263035",
+  "start": "2027-01-02T00:00:00+00:00",
+  "end": "2027-01-02T00:00:00+00:00",
+  "city": "mumbai",
+  "city_raw": "Mumbai",
+  "venue": "DevX Dynasty, A Wing, 7th Floor, 701-713, Dynasty Business Park, Andheri - Kurla Road, J B Nagar, Andheri East, Mumbai, Maharashtra 400065",
   "organizer": "",
   "description": "",
   "online": false
@@ -79,19 +79,6 @@
  },
  {
   "source": "allevents",
-  "title": "AI & Business Automation Meetup \u2013 Noida",
-  "url": "https://allevents.in/noida/ai-and-business-automation-meetup-noida-tickets/80002774931479",
-  "start": "2027-01-02T00:00:00+00:00",
-  "end": "2027-01-02T00:00:00+00:00",
-  "city": "noida",
-  "city_raw": "Noida",
-  "venue": "Ofis Square Tower",
-  "organizer": "Sahayak Business Club",
-  "description": "",
-  "online": false
- },
- {
-  "source": "allevents",
   "title": "How Founders Use AI : Delhi-NCR edition",
   "url": "https://allevents.in/noida/how-founders-use-ai-delhi-ncr-edition/4700031390254814",
   "start": "2027-01-02T00:00:00+00:00",
@@ -100,6 +87,19 @@
   "city_raw": "Noida",
   "venue": "DevX Noida, 7th Floor, Jask Tower, Plot No 19-20, Sector 125, Noida, Uttar Pradesh 201309",
   "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "AI & Business Automation Meetup \u2013 Noida",
+  "url": "https://allevents.in/noida/ai-and-business-automation-meetup-noida-tickets/80002774931479",
+  "start": "2027-01-02T00:00:00+00:00",
+  "end": "2027-01-02T00:00:00+00:00",
+  "city": "noida",
+  "city_raw": "Noida",
+  "venue": "Ofis Square Tower",
+  "organizer": "Sahayak Business Club",
   "description": "",
   "online": false
  },
@@ -872,6 +872,19 @@
  },
  {
   "source": "allevents",
+  "title": "Robotsav 2027 \u2013 National Robotics & Innovation Festival",
+  "url": "https://allevents.in/jaipur/robotsav-2027-national-robotics-and-innovation-festival-tickets/80001689474100",
+  "start": "2027-01-20T00:00:00+00:00",
+  "end": "2027-01-20T00:00:00+00:00",
+  "city": "jaipur",
+  "city_raw": "Jaipur",
+  "venue": "Rajasthan International Center",
+  "organizer": "Moinee Foundation",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
   "title": "AI GRCS Summit India \u00b7 2027",
   "url": "https://allevents.in/mumbai/ai-grcs-summit-india-\u00b7-2027-tickets/80004220970499",
   "start": "2027-01-21T00:00:00+00:00",
@@ -893,6 +906,19 @@
   "city_raw": "Mumbai",
   "venue": "Andheri East",
   "organizer": "",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Hyderabad's First University Certification Program in UX Design",
+  "url": "https://allevents.in/hyderabad/hyderabads-first-university-certification-program-in-ux-design/200031412048950",
+  "start": "2027-01-22T00:00:00+00:00",
+  "end": null,
+  "city": "hyderabad",
+  "city_raw": "Hyderabad",
+  "venue": "Jnafau College of Fine Arts",
+  "organizer": "Digital Telangana",
   "description": "",
   "online": false
  },
@@ -945,6 +971,19 @@
   "city_raw": "Chennai",
   "venue": "Dckap Technology",
   "organizer": "WordPress Chennai",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Global Startups Club | Startup Networking Gurugram | 23 January 2027",
+  "url": "https://allevents.in/gurugram/global-startups-club-startup-networking-gurugram-23-january-2027/80003855087664",
+  "start": "2027-01-23T00:00:00+00:00",
+  "end": "2027-01-23T00:00:00+00:00",
+  "city": "gurugram",
+  "city_raw": "Gurugram",
+  "venue": "HARTRON, IAMAI, NASSCOM",
+  "organizer": "MOJO CAPITAL",
   "description": "",
   "online": false
  },
@@ -1127,6 +1166,19 @@
   "city_raw": "Gurugram",
   "venue": "Location : TBD",
   "organizer": "Code4Hack",
+  "description": "",
+  "online": false
+ },
+ {
+  "source": "allevents",
+  "title": "Lenny\u2019s Newsletter Meetup in Noida (with free drinks courtesy of Higgsfield)",
+  "url": "https://allevents.in/noida/lennys-newsletter-meetup-in-noida-with-free-drinks-courtesy-of-higgsfield/4700031411543152",
+  "start": "2027-01-30T00:00:00+00:00",
+  "end": "2027-01-30T00:00:00+00:00",
+  "city": "noida",
+  "city_raw": "Noida",
+  "venue": "Noida",
+  "organizer": "",
   "description": "",
   "online": false
  },
