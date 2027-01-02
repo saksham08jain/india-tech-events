@@ -115,58 +115,6 @@
   ]
  },
  {
-  "name": "AimNxt GenAI",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/gen-ai-and-agentic-ai-course-with-python/80002803717870"
-  ]
- },
- {
-  "name": "Naitik",
-  "cities": [
-   "noida"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/noida/build-live-build-together-serverpod-hackathon/100002006182524937"
-  ]
- },
- {
-  "name": "Sahayak Business Club",
-  "cities": [
-   "noida"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/noida/ai-and-business-automation-meetup-noida-tickets/80002774931479"
-  ]
- },
- {
-  "name": "travarsa technology",
-  "cities": [
-   "kolkata"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/kolkata/search-engine-optimization-crash-course-andamp;-workshop-tickets/80003303863109"
-  ]
- },
- {
   "name": "Testbugit Solutions",
   "cities": [
    "hyderabad"
@@ -206,19 +154,6 @@
   ]
  },
  {
-  "name": "Quality Thought",
-  "cities": [
-   "hyderabad"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/hyderabad/free-data-science-demo-unlock-your-future-in-ai-and-machine-learning/100002008139546441"
-  ]
- },
- {
   "name": "Bhanu Teja Loya",
   "cities": [
    "hyderabad"
@@ -229,6 +164,19 @@
   ],
   "upcoming": [
    "https://allevents.in/hyderabad/confused-about-your-data-analyst-career-join-our-free-demo-and-discover-the-right-career-roadmap-tic/80003409846247"
+  ]
+ },
+ {
+  "name": "Quality Thought",
+  "cities": [
+   "hyderabad"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/hyderabad/free-data-science-demo-unlock-your-future-in-ai-and-machine-learning/100002008139546441"
   ]
  },
  {
@@ -281,19 +229,6 @@
   ],
   "upcoming": [
    "https://allevents.in/mumbai/women-web-empowerment-meetup-tickets/80003574501849"
-  ]
- },
- {
-  "name": "Frelo.work",
-  "cities": [
-   "mumbai"
-  ],
-  "event_count": 1,
-  "sources": [
-   "allevents"
-  ],
-  "upcoming": [
-   "https://allevents.in/mumbai/the-product-arena-tickets/80001932256233"
   ]
  },
  {
@@ -362,6 +297,19 @@
   ]
  },
  {
+  "name": "Frelo.work",
+  "cities": [
+   "mumbai"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/mumbai/the-product-arena-tickets/80001932256233"
+  ]
+ },
+ {
   "name": "Aditya Bansal",
   "cities": [
    "gurugram"
@@ -398,6 +346,19 @@
   ],
   "upcoming": [
    "https://allevents.in/mumbai/grand-e-com-ai-summit-2027-mumbai-tickets/80001322116348"
+  ]
+ },
+ {
+  "name": "Vikas Roy",
+  "cities": [
+   "delhi"
+  ],
+  "event_count": 1,
+  "sources": [
+   "allevents"
+  ],
+  "upcoming": [
+   "https://allevents.in/new-delhi/art-of-ai-a-creator-community-meetup-in-collaboration-with-adobe/4700031330710952"
   ]
  },
  {
